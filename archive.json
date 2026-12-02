@@ -11551,6 +11551,42 @@
         "YourStory"
       ],
       "sent_at": "2026-12-02T18:01:28+05:30"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "evening",
+      "theme": "US lawmakers grill tech titans while Indian billionaires pour billions into domestic AI funds.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Russian strikes on Ukraine kill 17 and hit German embassy"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Nvidia CEO Jensen Huang testifies on chip diversion and political pressure"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Azim Premji commits $1.5 billion to Premji Invest AI fund"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Rajya Sabha passes delimitation Bills amid heated opposition debate"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Inc42",
+        "OpenAI Blog",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-03T03:24:28+05:30"
     }
   ]
 }
