@@ -11504,6 +11504,53 @@
         "YourStory"
       ],
       "sent_at": "2026-12-02T16:34:58+05:30"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "evening",
+      "theme": "Kim Jong-un travels to Beijing while Indian startups secure millions in funding and AI releases accelerate across biotech and search.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Kim Jong-un Visits Beijing for First Time in 44 Years"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Microsoft Details AI-Assisted Cyber Attack on ISP Servers"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Google DeepMind Releases CellGemma for Cancer Drug Discovery"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Secret Alchemist Secures $6 Million to Expand Distribution"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Zoho Pauses Software Training Due to AI Disruption"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News India National",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-02T18:01:28+05:30"
     }
   ]
 }
