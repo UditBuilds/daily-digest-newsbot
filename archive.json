@@ -11482,6 +11482,58 @@
         "YourStory"
       ],
       "sent_at": "2026-12-03T18:01:34+05:30"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "evening",
+      "theme": "Razorpay files for a ₹2,700 Cr IPO while Mistral and OpenAI launch enterprise AI tools and geopolitical tensions persist in Kyiv.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Fresh Russian strikes kill 4 in Kyiv shopping centre"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "EU accuses Meta of failing to protect social media users from scam ads"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral launches Crashtral physics AI model for automotive crash simulation"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Razorpay files UDRHP for ₹2,700 Crore fresh issue IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India secures 12 medals at World Boxing Cup Finals in Tashkent"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "China launches space experiment complex using Kuaizhou-11 rocket"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India Startups",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-03T20:43:11+05:30"
     }
   ]
 }
