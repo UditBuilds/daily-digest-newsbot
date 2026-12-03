@@ -11435,6 +11435,53 @@
         "YourStory"
       ],
       "sent_at": "2026-12-03T06:01:33+05:30"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "evening",
+      "theme": "India passes a historic delimitation and women's quota bill while tech giants battle cybersecurity threats and funding milestones.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "China unveils life-size combat support robot"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Tech alliance issues urgent advanced encryption call"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Razorpay files UDRHP for ₹2,700 crore IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Parliament clears landmark Delimitation and Women's Reservation Bill"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "China launches space experiment complex via Kuaizhou-11"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India National",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-03T18:01:34+05:30"
     }
   ]
 }

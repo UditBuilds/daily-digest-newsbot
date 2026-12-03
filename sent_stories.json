@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Kim Jong-un makes rare state visit to Beijing after 44 years",
-      "sent_at": "2026-12-02T11:04:58.144915+00:00"
-    },
-    {
-      "headline": "Zoho pauses software development training due to job market shifts",
-      "sent_at": "2026-12-02T11:04:58.144915+00:00"
-    },
-    {
-      "headline": "Google DeepMind releases CellGemma for cancer drug discovery",
-      "sent_at": "2026-12-02T11:04:58.144915+00:00"
-    },
-    {
-      "headline": "PhysicsWallah acquires stakes in College Vidya and TeamLease EdTech",
-      "sent_at": "2026-12-02T11:04:58.144915+00:00"
-    },
-    {
-      "headline": "Kim Jong-un Visits Beijing for First Time in 44 Years",
-      "sent_at": "2026-12-02T12:31:28.235667+00:00"
-    },
-    {
-      "headline": "Microsoft Details AI-Assisted Cyber Attack on ISP Servers",
-      "sent_at": "2026-12-02T12:31:28.235667+00:00"
-    },
-    {
-      "headline": "Google DeepMind Releases CellGemma for Cancer Drug Discovery",
-      "sent_at": "2026-12-02T12:31:28.235667+00:00"
-    },
-    {
-      "headline": "Secret Alchemist Secures $6 Million to Expand Distribution",
-      "sent_at": "2026-12-02T12:31:28.235667+00:00"
-    },
-    {
-      "headline": "Zoho Pauses Software Training Due to AI Disruption",
-      "sent_at": "2026-12-02T12:31:28.235667+00:00"
-    },
-    {
       "headline": "Russian strikes on Ukraine kill 17 and hit German embassy",
       "sent_at": "2026-12-02T21:54:28.956688+00:00"
     },
@@ -75,6 +39,26 @@
     {
       "headline": "ESA Gaia telescope releases new mapping data revealing billions of Milky Way stars",
       "sent_at": "2026-12-03T00:31:33.225784+00:00"
+    },
+    {
+      "headline": "China unveils life-size combat support robot",
+      "sent_at": "2026-12-03T12:31:34.238731+00:00"
+    },
+    {
+      "headline": "Tech alliance issues urgent advanced encryption call",
+      "sent_at": "2026-12-03T12:31:34.238731+00:00"
+    },
+    {
+      "headline": "Razorpay files UDRHP for ₹2,700 crore IPO",
+      "sent_at": "2026-12-03T12:31:34.238731+00:00"
+    },
+    {
+      "headline": "Parliament clears landmark Delimitation and Women's Reservation Bill",
+      "sent_at": "2026-12-03T12:31:34.238731+00:00"
+    },
+    {
+      "headline": "China launches space experiment complex via Kuaizhou-11",
+      "sent_at": "2026-12-03T12:31:34.238731+00:00"
     }
   ]
 }
