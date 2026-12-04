@@ -11454,6 +11454,51 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-04T06:49:18+05:30"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "evening",
+      "theme": "Regulatory scrutiny intensifies for tech giants in Washington and financial markets in India as InCred sets its IPO price band and US senators grill Nvidia's CEO.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "South Korea appeal court reduces former president Yoon Suk-yeol's prison sentence"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "US senators challenge Nvidia CEO Jensen Huang over China chip exports"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Amazon releases open-weights Ergo model to rival xAI and OpenAI"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "InCred Holdings fixes IPO price band to raise capital at $1 billion valuation"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Reserve Bank of India targets April rollout for polymer currency notes"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News India National",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-04T18:01:27+05:30"
     }
   ]
 }
