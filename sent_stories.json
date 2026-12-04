@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Russian strikes on Ukraine kill 17 and hit German embassy",
-      "sent_at": "2026-12-02T21:54:28.956688+00:00"
-    },
-    {
-      "headline": "Nvidia CEO Jensen Huang testifies on chip diversion and political pressure",
-      "sent_at": "2026-12-02T21:54:28.956688+00:00"
-    },
-    {
-      "headline": "Azim Premji commits $1.5 billion to Premji Invest AI fund",
-      "sent_at": "2026-12-02T21:54:28.956688+00:00"
-    },
-    {
-      "headline": "Rajya Sabha passes delimitation Bills amid heated opposition debate",
-      "sent_at": "2026-12-02T21:54:28.956688+00:00"
-    },
-    {
-      "headline": "Rubio warns Ukraine war risks spreading into NATO territory",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
-      "headline": "Instagram cracks down on undisclosed realistic AI-generated images",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
-      "headline": "AWS brings Anthropic Claude on-premises for enterprise clients",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
-      "headline": "SoftBank monetizes ₹3,700 crore through Meesho and Lenskart stake sales",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
-      "headline": "Rajya Sabha debates contentious delimitation bills in special session",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
-      "headline": "ESA Gaia telescope releases new mapping data revealing billions of Milky Way stars",
-      "sent_at": "2026-12-03T00:31:33.225784+00:00"
-    },
-    {
       "headline": "China unveils life-size combat support robot",
       "sent_at": "2026-12-03T12:31:34.238731+00:00"
     },
@@ -83,6 +43,30 @@
     {
       "headline": "China launches space experiment complex using Kuaizhou-11 rocket",
       "sent_at": "2026-12-03T15:13:11.422705+00:00"
+    },
+    {
+      "headline": "Anthropic to launch applied frontier AI lab in India in early 2027",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
+    },
+    {
+      "headline": "NSA and Big Tech warn artificial intelligence threatens global encryption standards",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
+    },
+    {
+      "headline": "OpenAI and Salesforce launch ChatGPTforce integration for enterprise CRM workflows",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
+    },
+    {
+      "headline": "Travelstack raises ₹298 Crore from anchor investors ahead of public stock offering",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
+    },
+    {
+      "headline": "MeitY mandates social media platforms notify users of government takedown orders",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
+    },
+    {
+      "headline": "NASA contractor arrested for allegedly stealing moon rover wheel to sell on Facebook",
+      "sent_at": "2026-12-04T00:32:24.847937+00:00"
     }
   ]
 }
