@@ -11499,6 +11499,56 @@
         "YourStory"
       ],
       "sent_at": "2026-12-04T18:01:27+05:30"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "evening",
+      "theme": "Donald Trump's administration and political circle face high-profile legal and diplomatic friction while major AI companies push enterprise integration forward.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Donald Trump critic John Bolton sentenced to six months in federal prison"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "DoorDash suffers user data breach executed by automated AI tools"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic secures deal with Dai-ichi Life to deploy Claude Mythos by February 2027"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Gaurav Munjal's consumer AI venture Magic raises $11 million at $55 million valuation"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Reserve Bank of India targets April rollout for polymer currency notes"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Global scientists push back against proposed space mirror illumination project"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-05T02:35:18+05:30"
     }
   ]
 }
