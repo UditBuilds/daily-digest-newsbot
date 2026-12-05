@@ -1,217 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-05",
-      "slot": "morning",
-      "theme": "Russia strikes Kyiv while OpenAI launches a new model and Indian startups secure significant investments.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Russia hits Ukraine's security service headquarters in Kyiv"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "UN votes to adopt new world map to reflect Africa's true size"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "XDOF in talks for Series B at $1.2B valuation three months after stealth exit"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "AI compute provider Nscale seeks $3.5B in pre-IPO financing"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI launches GPT-6 Astra, a major upgrade to ChatGPT and Codex"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Google DeepMind releases WeatherNext 3, its most accurate AI weather forecasting model"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "KRAFTON to invest $250 Mn in Indian AI & Deeptech startups"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "SUGAR Cosmetics raises ₹145 Cr from A91 at near 80% valuation cut"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Two men rescued from Nepal hydropower tunnel after 9 days"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Blue Origin rocket explosion as powerful as Chernobyl blast"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-05T06:01:21+05:30"
-    },
-    {
-      "date": "2026-09-05",
-      "slot": "morning",
-      "theme": "OpenAI launches a new model while Hong Kong outlines its economic growth strategy.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump suggests US may target Iran's Pickaxe Mountain"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "DeepSeek plans large Huawei AI chip order for new data centre"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI officially launches GPT-6 Astra"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian startups raised over $177 Mn this week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Supreme Court awards pension to Mumbai engineer who forged ST certificate"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Blue Origin rocket explosion was roughly as powerful as Chernobyl blast"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-05T10:16:12+05:30"
-    },
-    {
-      "date": "2026-09-05",
-      "slot": "evening",
-      "theme": "China and Canada resume military talks after 8 years, while Indian startups raise $177M this week.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Canada and China hold first military talks in 8 years amid US pressure"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "WhatsApp rolls out third-party AI agent chats"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI announces GPT-6 Astra, a new generation of intelligence"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian startups raised over $177 Mn this week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "NIA court convicts 10 in 2013 Jhiram Valley Maoist attack case"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Scientists plan to search for alien debris on the Moon"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-05T18:01:23+05:30"
-    },
-    {
-      "date": "2026-09-05",
-      "slot": "evening",
-      "theme": "US strikes Iranian oil tankers after missile attacks, while OpenAI releases a new model capable of finding zero-day exploits.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US ‘disables’ or ‘destroys’ 3 Iran oil tankers after warships targeted"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "WhatsApp Starts Rolling Out Third-Party AI Agent Chats"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI has released a model it says can find and exploit zero-days on its own"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Ola Electric Board Approves Fresh ₹1,500 Cr Fundraise After ₹780 Cr QIP"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Putin orders 3-day pause in strikes on Kyiv as US delegation arrives in Russia"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Is There Alien Debris on the Moon? Some Scientists Plan to Find Out."
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-05T20:55:58+05:30"
-    },
-    {
       "date": "2026-09-06",
       "slot": "morning",
       "theme": "US envoys meet Putin in Moscow while Indian startups secure significant funding.",
@@ -11549,6 +11338,41 @@
         "YourStory"
       ],
       "sent_at": "2026-12-05T02:35:18+05:30"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "morning",
+      "theme": "TSMC commits US$100 billion to US expansion while Indian fintech giants restructure lending units and global regulators shift leadership.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "TSMC pledges an additional $100 billion for US chip manufacturing facilities"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Flipkart applies to transfer NBFC licence to PhonePe"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-05T06:01:33+05:30"
     }
   ]
 }
