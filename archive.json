@@ -11412,6 +11412,48 @@
         "YourStory"
       ],
       "sent_at": "2026-12-05T13:42:15+05:30"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "evening",
+      "theme": "UK intelligence reports heavy Russian casualties in Ukraine while tech giants navigate regulatory probes and secondary market investments.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral releases Crash Dynamics physics foundation model"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Kedaara Capital buys stake in Mosaic Wellness through secondary deal"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India rejects Pakistan's claim of Indian proxies behind Balochistan attack"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Inc42",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-05T18:01:23+05:30"
     }
   ]
 }
