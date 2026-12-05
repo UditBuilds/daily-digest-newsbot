@@ -11373,6 +11373,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-05T06:01:33+05:30"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "evening",
+      "theme": "Malaysia and Singapore counter US tariffs with economic integration while TSMC pours $100 billion into Arizona manufacturing.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Malaysia and Singapore expand economic zone to counter US tariffs"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "TSMC commits $100 billion to expand Arizona chip facility"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Flipkart launches ESOP buyback programme for current employees"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Maharashtra FDA suspends licences of celebrity-backed restaurants"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-05T13:42:15+05:30"
     }
   ]
 }
