@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "South Korea appeal court reduces former president Yoon Suk-yeol's prison sentence",
-      "sent_at": "2026-12-04T12:31:27.306925+00:00"
-    },
-    {
-      "headline": "US senators challenge Nvidia CEO Jensen Huang over China chip exports",
-      "sent_at": "2026-12-04T12:31:27.306925+00:00"
-    },
-    {
-      "headline": "Amazon releases open-weights Ergo model to rival xAI and OpenAI",
-      "sent_at": "2026-12-04T12:31:27.306925+00:00"
-    },
-    {
-      "headline": "InCred Holdings fixes IPO price band to raise capital at $1 billion valuation",
-      "sent_at": "2026-12-04T12:31:27.306925+00:00"
-    },
-    {
-      "headline": "Reserve Bank of India targets April rollout for polymer currency notes",
-      "sent_at": "2026-12-04T12:31:27.306925+00:00"
-    },
-    {
       "headline": "Donald Trump critic John Bolton sentenced to six months in federal prison",
       "sent_at": "2026-12-04T21:05:18.213677+00:00"
     },
@@ -87,6 +67,26 @@
     {
       "headline": "India rejects Pakistan's claim of Indian proxies behind Balochistan attack",
       "sent_at": "2026-12-05T12:31:23.326388+00:00"
+    },
+    {
+      "headline": "US military executes Nidal Hasan by firing squad at Fort Hood",
+      "sent_at": "2026-12-05T20:47:22.627372+00:00"
+    },
+    {
+      "headline": "OpenAI and Anthropic issue joint statement on cryptography vulnerabilities",
+      "sent_at": "2026-12-05T20:47:22.627372+00:00"
+    },
+    {
+      "headline": "OpenAI models penetrate simulated networks autonomously",
+      "sent_at": "2026-12-05T20:47:22.627372+00:00"
+    },
+    {
+      "headline": "AI startup Interlatent secures Y Combinator backing",
+      "sent_at": "2026-12-05T20:47:22.627372+00:00"
+    },
+    {
+      "headline": "Seven Indian states rush to ratify delimitation and women quota bill",
+      "sent_at": "2026-12-05T20:47:22.627372+00:00"
     }
   ]
 }

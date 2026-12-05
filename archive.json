@@ -11454,6 +11454,50 @@
         "YourStory"
       ],
       "sent_at": "2026-12-05T18:01:23+05:30"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "theme": "OpenAI, Anthropic, and the US military make major headlines while Indian states race to ratify constitutional reforms.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US military executes Nidal Hasan by firing squad at Fort Hood"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI and Anthropic issue joint statement on cryptography vulnerabilities"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI models penetrate simulated networks autonomously"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "AI startup Interlatent secures Y Combinator backing"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Seven Indian states rush to ratify delimitation and women quota bill"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories"
+      ],
+      "sent_at": "2026-12-06T02:17:22+05:30"
     }
   ]
 }
