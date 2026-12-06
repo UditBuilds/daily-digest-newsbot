@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Donald Trump critic John Bolton sentenced to six months in federal prison",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "DoorDash suffers user data breach executed by automated AI tools",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "Anthropic secures deal with Dai-ichi Life to deploy Claude Mythos by February 2027",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "Gaurav Munjal's consumer AI venture Magic raises $11 million at $55 million valuation",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "Reserve Bank of India targets April rollout for polymer currency notes",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "Global scientists push back against proposed space mirror illumination project",
-      "sent_at": "2026-12-04T21:05:18.213677+00:00"
-    },
-    {
-      "headline": "TSMC pledges an additional $100 billion for US chip manufacturing facilities",
-      "sent_at": "2026-12-05T00:31:33.324698+00:00"
-    },
-    {
-      "headline": "Flipkart applies to transfer NBFC licence to PhonePe",
-      "sent_at": "2026-12-05T00:31:33.324698+00:00"
-    },
-    {
       "headline": "Malaysia and Singapore expand economic zone to counter US tariffs",
       "sent_at": "2026-12-05T08:12:15.822546+00:00"
     },
@@ -87,6 +55,22 @@
     {
       "headline": "Seven Indian states rush to ratify delimitation and women quota bill",
       "sent_at": "2026-12-05T20:47:22.627372+00:00"
+    },
+    {
+      "headline": "Militant Attack Kills Eight in Pakistan",
+      "sent_at": "2026-12-06T00:31:36.240842+00:00"
+    },
+    {
+      "headline": "OpenAI and Anthropic Identify Internet Cryptography Weaknesses",
+      "sent_at": "2026-12-06T00:31:36.240842+00:00"
+    },
+    {
+      "headline": "Mistral Launches Crash Dynamics Physics Model",
+      "sent_at": "2026-12-06T00:31:36.240842+00:00"
+    },
+    {
+      "headline": "Seven States Prepare Delimitation and Women Quota Bill Ratification",
+      "sent_at": "2026-12-06T00:31:36.240842+00:00"
     }
   ]
 }

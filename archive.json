@@ -1,144 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-06",
-      "slot": "morning",
-      "theme": "US envoys meet Putin in Moscow while Indian startups secure significant funding.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US envoys meet Putin in Moscow for Ukraine talks"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Argentina threatens to sanction oil projects around Falkland Islands"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Seattle Times and Newsday sue OpenAI and Microsoft over AI training data"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic launches Fable 5.1"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "GPT-6 Astra Launches at $10/$50"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "D2C Luggage Brand Mokobara Bags ₹170 Cr"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "TCS HyperVault to invest ₹70,000 Cr to set up AI Data Centre in Hyderabad"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Those who put India in Fragile 5 doubting GDP: PM Modi"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-06T06:01:16+05:30"
-    },
-    {
-      "date": "2026-09-06",
-      "slot": "evening",
-      "theme": "US envoys push for peace in Ukraine, while OpenAI launches a new AI model and Ola Electric raises capital.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US envoys Witkoff, Kushner arrive in Kyiv after talks with Putin in Moscow"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "UBS demands new junior bankers show AI proficiency"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI launches GPT-6 Astra, facing subscriber delays"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Ola Electric clears Rs 1,500 Cr fund raise; COO quits"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Singapore minister hits out at anti-India racism after Nepal floods"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "South China Morning Post",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-06T18:01:57+05:30"
-    },
-    {
-      "date": "2026-09-06",
-      "slot": "evening",
-      "theme": "China expands military testing capabilities while OpenAI faces rollout challenges for its new AI model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China expands desert flight-test facility for stealth jets"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "China states it will not allow any country to achieve AI dominance"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI launches GPT-6 Astra, faces rollout delays"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Manipal Payment IPO price band fixed at Rs 322-339; issue opens September 9"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Amit Shah states Naxalism eradicated, narcotics next target by 2029"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-06T21:07:24+05:30"
-    },
-    {
       "date": "2026-09-07",
       "slot": "evening",
       "theme": "Israel escalates strikes in Lebanon, while OpenAI rolls out GPT-6 Astra and India's Defence Ministry approves ₹1.10 lakh crore in acquisitions.",
@@ -11498,6 +11360,46 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-06T02:17:22+05:30"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "morning",
+      "theme": "OpenAI and Anthropic discover internet cryptography flaws while geopolitical tensions escalate in the Strait of Hormuz and Pakistan.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Militant Attack Kills Eight in Pakistan"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI and Anthropic Identify Internet Cryptography Weaknesses"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral Launches Crash Dynamics Physics Model"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Seven States Prepare Delimitation and Women Quota Bill Ratification"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Inc42",
+        "Indian Express India",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories"
+      ],
+      "sent_at": "2026-12-06T06:01:36+05:30"
     }
   ]
 }
