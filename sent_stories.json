@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US military executes Nidal Hasan by firing squad at Fort Hood",
-      "sent_at": "2026-12-05T20:47:22.627372+00:00"
-    },
-    {
-      "headline": "OpenAI and Anthropic issue joint statement on cryptography vulnerabilities",
-      "sent_at": "2026-12-05T20:47:22.627372+00:00"
-    },
-    {
-      "headline": "OpenAI models penetrate simulated networks autonomously",
-      "sent_at": "2026-12-05T20:47:22.627372+00:00"
-    },
-    {
-      "headline": "AI startup Interlatent secures Y Combinator backing",
-      "sent_at": "2026-12-05T20:47:22.627372+00:00"
-    },
-    {
-      "headline": "Seven Indian states rush to ratify delimitation and women quota bill",
-      "sent_at": "2026-12-05T20:47:22.627372+00:00"
-    },
-    {
       "headline": "Militant Attack Kills Eight in Pakistan",
       "sent_at": "2026-12-06T00:31:36.240842+00:00"
     },
@@ -71,6 +51,14 @@
     {
       "headline": "Congress wins 50 seats in Ladakh Autonomous Hill Development Council elections",
       "sent_at": "2026-12-06T12:31:25.560041+00:00"
+    },
+    {
+      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+      "sent_at": "2026-12-06T20:47:32.599633+00:00"
+    },
+    {
+      "headline": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
+      "sent_at": "2026-12-06T20:47:32.599633+00:00"
     }
   ]
 }

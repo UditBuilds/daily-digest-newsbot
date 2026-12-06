@@ -11478,6 +11478,38 @@
         "YourStory"
       ],
       "sent_at": "2026-12-06T18:01:25+05:30"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "evening",
+      "theme": "Israel reshapes its political leadership while global tech giants navigate regulatory scrutiny and lending shifts.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Flipkart seeks RBI nod to hand its lending licence to PhonePe"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News Science",
+        "Inc42",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-07T02:17:32+05:30"
     }
   ]
 }
