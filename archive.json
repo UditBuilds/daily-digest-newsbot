@@ -11400,6 +11400,44 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-06T06:01:36+05:30"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "theme": "Standard Chartered suspends Hong Kong banking services for security upgrades while China backs Africa's UN Security Council push.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "China Backs Africa's UN Security Council Bid"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI and Anthropic Issue Cryptography Warning"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral Launches Crashtral Physics Foundation Model"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Seven Companies Prepare for Rs 6,000 Crore IPO Wave"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Inc42",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-06T13:27:36+05:30"
     }
   ]
 }
