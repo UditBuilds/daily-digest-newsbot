@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Malaysia and Singapore expand economic zone to counter US tariffs",
-      "sent_at": "2026-12-05T08:12:15.822546+00:00"
-    },
-    {
-      "headline": "TSMC commits $100 billion to expand Arizona chip facility",
-      "sent_at": "2026-12-05T08:12:15.822546+00:00"
-    },
-    {
-      "headline": "Flipkart launches ESOP buyback programme for current employees",
-      "sent_at": "2026-12-05T08:12:15.822546+00:00"
-    },
-    {
-      "headline": "Maharashtra FDA suspends licences of celebrity-backed restaurants",
-      "sent_at": "2026-12-05T08:12:15.822546+00:00"
-    },
-    {
-      "headline": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-      "sent_at": "2026-12-05T12:31:23.326388+00:00"
-    },
-    {
-      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "sent_at": "2026-12-05T12:31:23.326388+00:00"
-    },
-    {
-      "headline": "Mistral releases Crash Dynamics physics foundation model",
-      "sent_at": "2026-12-05T12:31:23.326388+00:00"
-    },
-    {
-      "headline": "Kedaara Capital buys stake in Mosaic Wellness through secondary deal",
-      "sent_at": "2026-12-05T12:31:23.326388+00:00"
-    },
-    {
-      "headline": "India rejects Pakistan's claim of Indian proxies behind Balochistan attack",
-      "sent_at": "2026-12-05T12:31:23.326388+00:00"
-    },
-    {
       "headline": "US military executes Nidal Hasan by firing squad at Fort Hood",
       "sent_at": "2026-12-05T20:47:22.627372+00:00"
     },
@@ -87,6 +51,26 @@
     {
       "headline": "Seven Companies Prepare for Rs 6,000 Crore IPO Wave",
       "sent_at": "2026-12-06T07:57:36.998692+00:00"
+    },
+    {
+      "headline": "Hamas confirms Israeli strike killed military chief in Gaza",
+      "sent_at": "2026-12-06T12:31:25.560041+00:00"
+    },
+    {
+      "headline": "UK spy chief warns of AI-amplified Russian misinformation threat in 2027",
+      "sent_at": "2026-12-06T12:31:25.560041+00:00"
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma open model for drug simulation",
+      "sent_at": "2026-12-06T12:31:25.560041+00:00"
+    },
+    {
+      "headline": "FirstCry parent Brainbees cuts Swara Baby Products IPO size to Rs 632 crore",
+      "sent_at": "2026-12-06T12:31:25.560041+00:00"
+    },
+    {
+      "headline": "Congress wins 50 seats in Ladakh Autonomous Hill Development Council elections",
+      "sent_at": "2026-12-06T12:31:25.560041+00:00"
     }
   ]
 }

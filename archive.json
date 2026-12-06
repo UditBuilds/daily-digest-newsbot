@@ -11438,6 +11438,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-06T13:27:36+05:30"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "evening",
+      "theme": "Israel eliminates a Hamas military chief in Gaza while Google DeepMind releases the CellGemma model for drug simulation.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Hamas confirms Israeli strike killed military chief in Gaza"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "UK spy chief warns of AI-amplified Russian misinformation threat in 2027"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Google DeepMind releases CellGemma open model for drug simulation"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "FirstCry parent Brainbees cuts Swara Baby Products IPO size to Rs 632 crore"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Congress wins 50 seats in Ladakh Autonomous Hill Development Council elections"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Inc42",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-06T18:01:25+05:30"
     }
   ]
 }
