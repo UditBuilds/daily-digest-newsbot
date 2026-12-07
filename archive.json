@@ -1,110 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-07",
-      "slot": "evening",
-      "theme": "Israel escalates strikes in Lebanon, while OpenAI rolls out GPT-6 Astra and India's Defence Ministry approves ₹1.10 lakh crore in acquisitions.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Israeli air strikes kill at least 10 in southern Lebanon"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China warns against ‘third party’ interference after reports of US pressure on Mexico"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "AI could pose ‘existential’ risk to humanity, UN rights chief warns"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI launches GPT-6 Astra, faces user lockout issues"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Upstox Launches US Stock Investing After IFSCA Nod"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Navana.ai Raises ₹40 Cr To Scale Voice AI Platform"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Defence ministry clears Rs 1.10 lakh crore acquisition proposals for Armed Forces"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "LPG refill booking interval cut to 25 days in rural areas, matching urban rule"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Google News xAI Grok",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Ken",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-07T18:01:34+05:30"
-    },
-    {
-      "date": "2026-09-07",
-      "slot": "evening",
-      "theme": "Sweden boosts defense with US arms, while OpenAI unveils its new GPT-6 Astra model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Sweden buys US rocket artillery for US$730 million amid Russia fears"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "OpenAI chief scientist warns no-one is prepared for consequences of AI"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Nvidia's Jensen Huang declares 'AGI has arrived' as OpenAI unveils GPT-6 Astra"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Swiggy To Sell Lynk To Udaan For ₹500 Cr, Pick Up 3.2% Stake In B2B Unicorn"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'Space ecosystem has to grow': Isro chief defends expanding private sector role"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Space wars are no longer science fiction: How nations are preparing for conflict in orbit"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-07T23:19:55+05:30"
-    },
-    {
       "date": "2026-09-08",
       "slot": "morning",
       "theme": "India joins 24 nations for 6G network development while OpenAI launches a new GPT model.",
@@ -11510,6 +11406,49 @@
         "YourStory"
       ],
       "sent_at": "2026-12-07T02:17:32+05:30"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "morning",
+      "theme": "Israel faces a monumental political shift as Gadi Eisenkot forms a new government to unseat Benjamin Netanyahu while global AI competition intensifies with Alibaba challenging Western frontier models.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Gadi Eisenkot forms new Israeli government to challenge Netanyahu"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "YouTube demonetizes AI-generated music across global platform"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Alibaba releases Qwen4 matching Claude Sonnet 5.5 on accounting benchmarks"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Fibe opens lending tech IPO on December 10"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Congress secures 50 seats in Ladakh Autonomous Hill Development Council elections"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories"
+      ],
+      "sent_at": "2026-12-07T06:01:28+05:30"
     }
   ]
 }
