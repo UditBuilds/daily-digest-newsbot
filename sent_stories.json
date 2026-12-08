@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Hamas confirms Israeli strike killed military chief in Gaza",
-      "sent_at": "2026-12-06T12:31:25.560041+00:00"
-    },
-    {
-      "headline": "UK spy chief warns of AI-amplified Russian misinformation threat in 2027",
-      "sent_at": "2026-12-06T12:31:25.560041+00:00"
-    },
-    {
-      "headline": "Google DeepMind releases CellGemma open model for drug simulation",
-      "sent_at": "2026-12-06T12:31:25.560041+00:00"
-    },
-    {
-      "headline": "FirstCry parent Brainbees cuts Swara Baby Products IPO size to Rs 632 crore",
-      "sent_at": "2026-12-06T12:31:25.560041+00:00"
-    },
-    {
-      "headline": "Congress wins 50 seats in Ladakh Autonomous Hill Development Council elections",
-      "sent_at": "2026-12-06T12:31:25.560041+00:00"
-    },
-    {
-      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-      "sent_at": "2026-12-06T20:47:32.599633+00:00"
-    },
-    {
-      "headline": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
-      "sent_at": "2026-12-06T20:47:32.599633+00:00"
-    },
-    {
       "headline": "Gadi Eisenkot forms new Israeli government to challenge Netanyahu",
       "sent_at": "2026-12-07T00:31:28.162702+00:00"
     },
@@ -71,6 +43,30 @@
     {
       "headline": "China Collects Deep-Space Samples From Asteroid Suspected to Be Moon Fragment",
       "sent_at": "2026-12-07T08:44:17.905971+00:00"
+    },
+    {
+      "headline": "More than 100 states sign declaration to uphold rules of war",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "Instinct and DoorDash partner for agent-led food deliveries",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "Google DeepMind open-sources CellGemma model",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "Cortex Datacenters commits ₹60,000 Cr for Maharashtra AI data centers",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "Bharat Forge consortium wins contract for India's fifth-generation stealth fighter",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "NASA unveils initial images from the Nancy Grace Roman Space Telescope",
+      "sent_at": "2026-12-08T00:31:27.140735+00:00"
     }
   ]
 }
