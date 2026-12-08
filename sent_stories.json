@@ -1,50 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Gadi Eisenkot forms new Israeli government to challenge Netanyahu",
-      "sent_at": "2026-12-07T00:31:28.162702+00:00"
-    },
-    {
-      "headline": "YouTube demonetizes AI-generated music across global platform",
-      "sent_at": "2026-12-07T00:31:28.162702+00:00"
-    },
-    {
-      "headline": "Alibaba releases Qwen4 matching Claude Sonnet 5.5 on accounting benchmarks",
-      "sent_at": "2026-12-07T00:31:28.162702+00:00"
-    },
-    {
-      "headline": "Fibe opens lending tech IPO on December 10",
-      "sent_at": "2026-12-07T00:31:28.162702+00:00"
-    },
-    {
-      "headline": "Congress secures 50 seats in Ladakh Autonomous Hill Development Council elections",
-      "sent_at": "2026-12-07T00:31:28.162702+00:00"
-    },
-    {
-      "headline": "China Property Stocks Rally Following Politburo Housing Stabilisation Pledge",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
-      "headline": "Vibe-Coding Startup Anything Shuts Down AI App Builder After Valuation Peak",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
-      "headline": "Mistral Releases Crashtral Physics Foundation Model For Crash Dynamics",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
-      "headline": "Lending Tech Startup Fibe Sets IPO Price Band Targeting ₹6,800 Cr Valuation",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
-      "headline": "Assam and Bihar Become First States to Ratify Parliamentary Delimitation Bill",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
-      "headline": "China Collects Deep-Space Samples From Asteroid Suspected to Be Moon Fragment",
-      "sent_at": "2026-12-07T08:44:17.905971+00:00"
-    },
-    {
       "headline": "More than 100 states sign declaration to uphold rules of war",
       "sent_at": "2026-12-08T00:31:27.140735+00:00"
     },
@@ -67,6 +23,22 @@
     {
       "headline": "NASA unveils initial images from the Nancy Grace Roman Space Telescope",
       "sent_at": "2026-12-08T00:31:27.140735+00:00"
+    },
+    {
+      "headline": "Australia police arrest accountant accused of spying for China",
+      "sent_at": "2026-12-08T11:06:20.365053+00:00"
+    },
+    {
+      "headline": "Anthropic mathematician claims Claude-aided proofs for math conjectures",
+      "sent_at": "2026-12-08T11:06:20.365053+00:00"
+    },
+    {
+      "headline": "Sachin Bansal’s Navi bags $100 Mn from Elevation Capital and Prosus",
+      "sent_at": "2026-12-08T11:06:20.365053+00:00"
+    },
+    {
+      "headline": "NASA’s Roman Space Telescope reveals first cosmic images",
+      "sent_at": "2026-12-08T11:06:20.365053+00:00"
     }
   ]
 }

@@ -11351,6 +11351,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-08T06:01:27+05:30"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "theme": "Sachin Bansal's Navi secures $100M while global tech forces navigate intelligence spillovers and space discoveries.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Australia police arrest accountant accused of spying for China"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic mathematician claims Claude-aided proofs for math conjectures"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Sachin Bansal’s Navi bags $100 Mn from Elevation Capital and Prosus"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA’s Roman Space Telescope reveals first cosmic images"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-08T16:36:20+05:30"
     }
   ]
 }
