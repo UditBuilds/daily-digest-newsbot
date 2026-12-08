@@ -11390,6 +11390,59 @@
         "YourStory"
       ],
       "sent_at": "2026-12-08T16:36:20+05:30"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "evening",
+      "theme": "US authorities seize millions in illicit Chinese chemical shipments as regional border strikes escalate between Afghanistan and Pakistan.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Seizes Over 1 Million Pounds of Chinese Precursor Chemicals"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Anthropic Restricts Claude From Cryptographic Vulnerability Research"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Google Launches Nano Banana 3 Image Model in Search"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "InCred Raises ₹445 Cr From Anchor Investors Ahead of IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Supreme Court Reinstates IAS Officer Compulsorily Retired Over Stadium Walk"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA Releases First Images From Roman Space Telescope"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Indian Express India",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-09T05:11:58+05:30"
     }
   ]
 }
