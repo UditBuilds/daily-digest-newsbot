@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Australia police arrest accountant accused of spying for China",
-      "sent_at": "2026-12-08T11:06:20.365053+00:00"
-    },
-    {
-      "headline": "Anthropic mathematician claims Claude-aided proofs for math conjectures",
-      "sent_at": "2026-12-08T11:06:20.365053+00:00"
-    },
-    {
-      "headline": "Sachin Bansal’s Navi bags $100 Mn from Elevation Capital and Prosus",
-      "sent_at": "2026-12-08T11:06:20.365053+00:00"
-    },
-    {
-      "headline": "NASA’s Roman Space Telescope reveals first cosmic images",
-      "sent_at": "2026-12-08T11:06:20.365053+00:00"
-    },
-    {
       "headline": "US Seizes Over 1 Million Pounds of Chinese Precursor Chemicals",
       "sent_at": "2026-12-08T23:41:58.385929+00:00"
     },
@@ -63,6 +47,26 @@
     {
       "headline": "NASA and Congress Reach Bipartisan NASA Authorization Agreement",
       "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "North Korea fires multiple ballistic missiles toward East Sea",
+      "sent_at": "2026-12-09T11:49:34.254537+00:00"
+    },
+    {
+      "headline": "Anthropic blocks Claude AI from cracking security and encryption systems",
+      "sent_at": "2026-12-09T11:49:34.254537+00:00"
+    },
+    {
+      "headline": "Anthropic's Claude AI assists PhD student in discovering dwarf planet",
+      "sent_at": "2026-12-09T11:49:34.254537+00:00"
+    },
+    {
+      "headline": "Kids' lifestyle brand Basil raises Rs 60 crore in Series A funding",
+      "sent_at": "2026-12-09T11:49:34.254537+00:00"
+    },
+    {
+      "headline": "Union Cabinet approves Rs 8,872 crore for Sagarmala 2.0 and railway expansion",
+      "sent_at": "2026-12-09T11:49:34.254537+00:00"
     }
   ]
 }

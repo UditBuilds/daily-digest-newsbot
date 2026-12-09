@@ -11327,6 +11327,53 @@
         "YourStory"
       ],
       "sent_at": "2026-12-09T06:01:30+05:30"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "evening",
+      "theme": "North Korea fires ballistic missiles while Anthropic restricts Claude from encryption attacks and Indian kids' brand Basil raises 60 crore.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "North Korea fires multiple ballistic missiles toward East Sea"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Anthropic blocks Claude AI from cracking security and encryption systems"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic's Claude AI assists PhD student in discovering dwarf planet"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Kids' lifestyle brand Basil raises Rs 60 crore in Series A funding"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Union Cabinet approves Rs 8,872 crore for Sagarmala 2.0 and railway expansion"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News D2C Funding",
+        "Google News Geopolitics",
+        "Google News India Startups",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-09T17:19:34+05:30"
     }
   ]
 }
