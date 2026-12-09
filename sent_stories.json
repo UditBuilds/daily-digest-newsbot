@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "More than 100 states sign declaration to uphold rules of war",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
-      "headline": "Instinct and DoorDash partner for agent-led food deliveries",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
-      "headline": "Google DeepMind open-sources CellGemma model",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
-      "headline": "Cortex Datacenters commits ₹60,000 Cr for Maharashtra AI data centers",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
-      "headline": "Bharat Forge consortium wins contract for India's fifth-generation stealth fighter",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
-      "headline": "NASA unveils initial images from the Nancy Grace Roman Space Telescope",
-      "sent_at": "2026-12-08T00:31:27.140735+00:00"
-    },
-    {
       "headline": "Australia police arrest accountant accused of spying for China",
       "sent_at": "2026-12-08T11:06:20.365053+00:00"
     },
@@ -63,6 +39,30 @@
     {
       "headline": "NASA Releases First Images From Roman Space Telescope",
       "sent_at": "2026-12-08T23:41:58.385929+00:00"
+    },
+    {
+      "headline": "US Seizes 1 Million Pounds of Chinese Precursor Chemicals",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "Anthropic Bans Claude Users From Researching Encryption Vulnerabilities",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "Google Launches Nano Banana 3 in Search",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "Xometry Acquires Bengaluru Manufacturing Startup CBCatalyst",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "Supreme Court Reinstates Controversial IAS Officer Rinku Dhugga",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
+    },
+    {
+      "headline": "NASA and Congress Reach Bipartisan NASA Authorization Agreement",
+      "sent_at": "2026-12-09T00:31:30.465245+00:00"
     }
   ]
 }
