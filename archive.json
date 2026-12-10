@@ -11291,6 +11291,55 @@
         "YourStory"
       ],
       "sent_at": "2026-12-10T08:57:25+05:30"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "evening",
+      "theme": "Nvidia issues supply and compliance warnings while Hong Kong courts jail 11 subversion activists.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Hong Kong top court hears subversion appeals from 11 jailed activists"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Nvidia details compliance and China sales challenges in new regulatory filing"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic introduces app-publishing feature and Explore hub to Claude"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "PhysicsWallah appoints former Atlassian executive Puneet Kala as CTO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Allahabad High Court curbs Noida District Magistrate powers over journalist detention"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ESA tracks BepiColombo spacecraft approach to Mercury"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-10T18:01:32+05:30"
     }
   ]
 }

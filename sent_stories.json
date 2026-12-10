@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "North Korea fires multiple ballistic missiles toward East Sea",
-      "sent_at": "2026-12-09T11:49:34.254537+00:00"
-    },
-    {
-      "headline": "Anthropic blocks Claude AI from cracking security and encryption systems",
-      "sent_at": "2026-12-09T11:49:34.254537+00:00"
-    },
-    {
-      "headline": "Anthropic's Claude AI assists PhD student in discovering dwarf planet",
-      "sent_at": "2026-12-09T11:49:34.254537+00:00"
-    },
-    {
-      "headline": "Kids' lifestyle brand Basil raises Rs 60 crore in Series A funding",
-      "sent_at": "2026-12-09T11:49:34.254537+00:00"
-    },
-    {
-      "headline": "Union Cabinet approves Rs 8,872 crore for Sagarmala 2.0 and railway expansion",
-      "sent_at": "2026-12-09T11:49:34.254537+00:00"
-    },
-    {
       "headline": "Israel's Eisenkot seals coalition deal to oust Netanyahu",
       "sent_at": "2026-12-10T00:31:32.086803+00:00"
     },
@@ -67,6 +47,30 @@
     {
       "headline": "China's Tianwen-2 Spacecraft Retrieves First Samples From Asteroid 2016 HO3",
       "sent_at": "2026-12-10T03:27:25.762029+00:00"
+    },
+    {
+      "headline": "Hong Kong top court hears subversion appeals from 11 jailed activists",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
+    },
+    {
+      "headline": "Nvidia details compliance and China sales challenges in new regulatory filing",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
+    },
+    {
+      "headline": "Anthropic introduces app-publishing feature and Explore hub to Claude",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
+    },
+    {
+      "headline": "PhysicsWallah appoints former Atlassian executive Puneet Kala as CTO",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
+    },
+    {
+      "headline": "Allahabad High Court curbs Noida District Magistrate powers over journalist detention",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
+    },
+    {
+      "headline": "ESA tracks BepiColombo spacecraft approach to Mercury",
+      "sent_at": "2026-12-10T12:31:32.827496+00:00"
     }
   ]
 }
