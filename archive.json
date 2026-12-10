@@ -11239,6 +11239,58 @@
         "YourStory"
       ],
       "sent_at": "2026-12-10T06:01:32+05:30"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "morning",
+      "theme": "NVIDIA executive shakeups rattle global tech markets while India expands its international trade corridors.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Colombia Deploys Troops After Drone Targets Presidential Helicopter"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "NVIDIA Cuts CEO Jensen Huang's Salary to $1 Amid Investigations"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Claude AI Spots Candidate for Planet 9 in Under Five Hours"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Valkai Secures $1.5B Valuation in Series B Funding Round"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "PM Modi Launches Four-Nation Tour to Finalize European Trade Deals"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "China's Tianwen-2 Spacecraft Retrieves First Samples From Asteroid 2016 HO3"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-10T08:57:25+05:30"
     }
   ]
 }
