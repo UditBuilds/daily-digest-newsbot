@@ -11340,6 +11340,56 @@
         "YourStory"
       ],
       "sent_at": "2026-12-10T18:01:32+05:30"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "evening",
+      "theme": "US military pivots missile units to the Pacific while OpenAI and Anthropic race ahead in enterprise AI dominance.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Army reassigns Typhon missile battalion to Pacific command"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Palantir alumni push enterprise AI modernization startup Conduct to $1.35B valuation"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI unveils GPT-6.3 Raptor internal model with advanced reasoning capabilities"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Amazon launches inventory-based cross-border exports from India following FDI rule changes"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Congress Working Committee backs Rahul Gandhi and launches nationwide political campaign"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ESA space probe BepiColombo transmits data during final approach to Mercury"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-10T20:12:25+05:30"
     }
   ]
 }
