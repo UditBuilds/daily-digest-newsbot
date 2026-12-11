@@ -1,216 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-11",
-      "slot": "morning",
-      "theme": "Israel escalates attacks in Lebanon while OpenAI expands ChatGPT into financial services and India tightens e-commerce rules.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Israel says it destroyed Hezbollah base in Lebanon’s Ali al-Taher ridge"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI Launches ChatGPT For Financial Services In Partnership With Top Brokerages, Research Firms Including Morgan Stanley, S&P"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Govt Tightens Ecommerce Rules Ahead Of The Festive Season"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Putin lands in Delhi for Brics Summit, to meet PM Modi today"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Pashinyan presents Armenia’s space ambitions at Paris summit"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google AI Blog",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-11T06:01:20+05:30"
-    },
-    {
-      "date": "2026-09-11",
-      "slot": "morning",
-      "theme": "Israel destroys Hezbollah tunnels, while OpenAI launches ChatGPT for financial services and India's Pocket FM doubles revenue with AI.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Israel destroys Hezbollah tunnel network in Lebanon, triggering tremor"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "South China Sea: Manila says flares fired at aircraft near Subi, Mischief Reefs"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "India’s Pocket FM doubles revenue run rate to $500M as AI powers 93% of audio content"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Introducing ChatGPT for Financial Services - OpenAI"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Says It Blocked Possible Efforts to Build Biological Weapons - The New York Times"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Hero Motors’ Rs 1,000 Cr IPO to open on September 16; price band fixed at Rs 79–84 per share"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "India adds 30 new nuclear warheads, total at 190: US Study"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Mercury may be shrinking faster than scientists expected - NBC News"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-11T10:27:29+05:30"
-    },
-    {
-      "date": "2026-09-11",
-      "slot": "evening",
-      "theme": "Anthropic identifies AI misuse in biological weapons and espionage, while India's Popo Global raises ₹532 Cr for its restaurant brands.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Anthropic blocks possible attempt to use AI to make biological weapons"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Beijing freezes plant approvals for energy-storage batteries amid overcapacity fears"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic claims Claude AI used for missile projects, global espionage"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Paris Panini Parent Popo Global Raises ₹532 Cr From Artal Asia"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Triptii Dimri Backs D2C Brand Peep Beauty As Investor, Co-Creator"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Putin invites PM Modi to Russia for 24th annual summit - key points from Brics summit"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Ken",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-11T18:01:30+05:30"
-    },
-    {
-      "date": "2026-09-11",
-      "slot": "evening",
-      "theme": "BRICS leaders discuss global trade and influence while AI models face scrutiny for misuse.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Twenty-Five Years After 9/11: Terrorism, geopolitics and the changing global order"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Meta says it’s changing AI suggestions after posing invasive personal questions"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Says Yemen Group Used Claude in Missile Development"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "{Funding Alert} Triptii Dimri Joins D2C Beauty Startup Peep Beauty as Investor"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'Trade barriers rising globally, India building bridges': PM Modi at Brics forum"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Scientists discover mysterious new X-ray objects 'unlike any they have seen before'"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News D2C Funding",
-        "Google News Geopolitics",
-        "Google News India Startups",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-11T22:10:36+05:30"
-    },
-    {
       "date": "2026-09-12",
       "slot": "morning",
       "theme": "US-China tech tensions rise as Chinese AI firms avoid US delegation, while Anthropic's AI is implicated in military applications.",
@@ -11390,6 +11180,57 @@
         "YourStory"
       ],
       "sent_at": "2026-12-10T20:12:25+05:30"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "morning",
+      "theme": "Political upheaval in Israel reshapes global diplomacy while major AI agents and tech tools roll out worldwide.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Gadi Eisenkot ousts Benjamin Netanyahu to become Israel's 15th prime minister"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Google integrates AI skills and RCS messaging into Chrome and Google Messages"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic launches Claude Duet globally without a waitlist"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Elevation Capital and Peak XV sell ₹1,866 crore in Meesho shares"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Javokhir Sindarov dethrones D Gukesh at the World Chess Championship"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Astronomer discovers a new galaxy in NASA Roman telescope imagery"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories"
+      ],
+      "sent_at": "2026-12-11T06:01:28+05:30"
     }
   ]
 }
