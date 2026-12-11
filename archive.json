@@ -11281,6 +11281,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-11T11:32:26+05:30"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "evening",
+      "theme": "China pushes back against US AI restrictions while Indian defense tech startup Raphe mPhibr hits unicorn status at a $2.25B valuation.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US AI Proposal Sparks Chinese Industry Backlash"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Raphe mPhibr Secures Unicorn Status"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Government Permits Phased SIM Binding Rollout"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India National",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-11T18:01:40+05:30"
     }
   ]
 }
