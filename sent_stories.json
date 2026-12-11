@@ -1,54 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Israel's Eisenkot seals coalition deal to oust Netanyahu",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "Valkai hits $1.5B valuation with Sequoia and a16z backing",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "OpenAI and Moonshot launch safety intervention tools",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "Elevation Capital sells Paytm shares worth ₹1,999 crore",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "China's Tianwen-2 spacecraft samples asteroid 2016 HO3",
-      "sent_at": "2026-12-10T00:31:32.086803+00:00"
-    },
-    {
-      "headline": "Colombia Deploys Troops After Drone Targets Presidential Helicopter",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
-      "headline": "NVIDIA Cuts CEO Jensen Huang's Salary to $1 Amid Investigations",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
-      "headline": "Anthropic Claude AI Spots Candidate for Planet 9 in Under Five Hours",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
-      "headline": "Valkai Secures $1.5B Valuation in Series B Funding Round",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
-      "headline": "PM Modi Launches Four-Nation Tour to Finalize European Trade Deals",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
-      "headline": "China's Tianwen-2 Spacecraft Retrieves First Samples From Asteroid 2016 HO3",
-      "sent_at": "2026-12-10T03:27:25.762029+00:00"
-    },
-    {
       "headline": "Hong Kong top court hears subversion appeals from 11 jailed activists",
       "sent_at": "2026-12-10T12:31:32.827496+00:00"
     },
@@ -119,6 +71,30 @@
     {
       "headline": "Astronomer discovers a new galaxy in NASA Roman telescope imagery",
       "sent_at": "2026-12-11T00:31:28.404584+00:00"
+    },
+    {
+      "headline": "Nvidia to lease Vera Rubin systems to regional cloud providers to block China diversion",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
+    },
+    {
+      "headline": "Google engineer resigns over AI weapons development and development pace",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
+    },
+    {
+      "headline": "Anthropic launches Claude Duet globally across 150 countries without waitlists",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
+    },
+    {
+      "headline": "Sachin Bansal-led Navi files DRHP with SEBI for ₹3,000 Cr IPO",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
+    },
+    {
+      "headline": "PM Modi and Czech Republic leadership finalize strategic defense partnership",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
+    },
+    {
+      "headline": "ESA prepares BepiColombo spacecraft for Mercury orbital insertion",
+      "sent_at": "2026-12-11T06:02:26.651848+00:00"
     }
   ]
 }

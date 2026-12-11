@@ -11231,6 +11231,56 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-11T06:01:28+05:30"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "evening",
+      "theme": "Nvidia shifts hardware distribution strategy while fintech startups in India and enterprise AI agents scale globally.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Nvidia to lease Vera Rubin systems to regional cloud providers to block China diversion"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Google engineer resigns over AI weapons development and development pace"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic launches Claude Duet globally across 150 countries without waitlists"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Sachin Bansal-led Navi files DRHP with SEBI for ₹3,000 Cr IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "PM Modi and Czech Republic leadership finalize strategic defense partnership"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ESA prepares BepiColombo spacecraft for Mercury orbital insertion"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-11T11:32:26+05:30"
     }
   ]
 }
