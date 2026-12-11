@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Army reassigns Typhon missile battalion to Pacific command",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
-      "headline": "Palantir alumni push enterprise AI modernization startup Conduct to $1.35B valuation",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
-      "headline": "OpenAI unveils GPT-6.3 Raptor internal model with advanced reasoning capabilities",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
-      "headline": "Amazon launches inventory-based cross-border exports from India following FDI rule changes",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
-      "headline": "Congress Working Committee backs Rahul Gandhi and launches nationwide political campaign",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
-      "headline": "ESA space probe BepiColombo transmits data during final approach to Mercury",
-      "sent_at": "2026-12-10T14:42:25.181254+00:00"
-    },
-    {
       "headline": "Gadi Eisenkot ousts Benjamin Netanyahu to become Israel's 15th prime minister",
       "sent_at": "2026-12-11T00:31:28.404584+00:00"
     },
@@ -83,6 +59,30 @@
     {
       "headline": "Government Permits Phased SIM Binding Rollout",
       "sent_at": "2026-12-11T12:31:40.677883+00:00"
+    },
+    {
+      "headline": "Israel Prime Minister Gadi Eisenkot Takes Office and Signals Shift on Iran",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
+    },
+    {
+      "headline": "Senator Elizabeth Warren Targets AI Industry Executives Over Data Practices",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
+    },
+    {
+      "headline": "Anthropic Launches Claude Duet Across 150 Countries With QuickBooks Integration",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
+    },
+    {
+      "headline": "InCred Holdings Closes IPO With 4.41X Oversubscription Led by QIB Demand",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
+    },
+    {
+      "headline": "Congress Party Faces Political Backlash Following Mathura Rally Remarks",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
+    },
+    {
+      "headline": "Spacecraft Make Historic Findings After Eight Years at Mercury",
+      "sent_at": "2026-12-11T15:32:20.193760+00:00"
     }
   ]
 }
