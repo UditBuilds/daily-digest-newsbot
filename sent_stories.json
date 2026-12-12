@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US AI Proposal Sparks Chinese Industry Backlash",
-      "sent_at": "2026-12-11T12:31:40.677883+00:00"
-    },
-    {
-      "headline": "Raphe mPhibr Secures Unicorn Status",
-      "sent_at": "2026-12-11T12:31:40.677883+00:00"
-    },
-    {
-      "headline": "Government Permits Phased SIM Binding Rollout",
-      "sent_at": "2026-12-11T12:31:40.677883+00:00"
-    },
-    {
       "headline": "Israel Prime Minister Gadi Eisenkot Takes Office and Signals Shift on Iran",
       "sent_at": "2026-12-11T15:32:20.193760+00:00"
     },
@@ -87,6 +75,18 @@
     {
       "headline": "President Droupadi Murmu gives assent to delimitation Bill linked to women's quota",
       "sent_at": "2026-12-12T12:31:25.789742+00:00"
+    },
+    {
+      "headline": "Malaysia launches $18 billion China-backed East Coast Rail Link",
+      "sent_at": "2026-12-12T14:58:35.696867+00:00"
+    },
+    {
+      "headline": "OpenAI releases GPT-6.3 Astra with native audio and video capabilities",
+      "sent_at": "2026-12-12T14:58:35.696867+00:00"
+    },
+    {
+      "headline": "Raphe mPhibr raises ₹200 Cr at a $2.25 billion valuation",
+      "sent_at": "2026-12-12T14:58:35.696867+00:00"
     }
   ]
 }

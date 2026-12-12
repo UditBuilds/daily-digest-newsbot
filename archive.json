@@ -11308,6 +11308,41 @@
         "YourStory"
       ],
       "sent_at": "2026-12-12T18:01:25+05:30"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "evening",
+      "theme": "OpenAI drops GPT-6.3 Astra while major infrastructure projects and political collapses shake global markets from Malaysia to Belgium.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Malaysia launches $18 billion China-backed East Coast Rail Link"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI releases GPT-6.3 Astra with native audio and video capabilities"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Raphe mPhibr raises ₹200 Cr at a $2.25 billion valuation"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Indian Express India",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-12T20:28:35+05:30"
     }
   ]
 }
