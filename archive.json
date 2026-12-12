@@ -1,194 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-12",
-      "slot": "morning",
-      "theme": "US-China tech tensions rise as Chinese AI firms avoid US delegation, while Anthropic's AI is implicated in military applications.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Chinese AI firms shunned US delegation over sanctions fears, commission says"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Rebels used Anthropic’s AI bot to develop guided weapons, report says"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "RentoMojo IPO Ends With 72.88X Subscription, QIB Portion Booked 177X"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "SC's 13 queries to FSSAI: 'Give details on shape, size, colour of food label'"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-12T06:01:18+05:30"
-    },
-    {
-      "date": "2026-09-12",
-      "slot": "morning",
-      "theme": "Anthropic exposes Claude AI misuse for weapons development while Indian startups raise over $321M.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "America marks 25th anniversary of 9/11 attacks"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Mecka AI nears $500M valuation in Sequoia-led deal"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic finds Claude AI used for missile, influence projects in UAE, Iran, Yemen"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian Startups Raised Over $321.9 Mn This Week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "China Southern to resume Guangzhou-Delhi flights ahead of Xi's India visit"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-12T10:20:27+05:30"
-    },
-    {
-      "date": "2026-09-12",
-      "slot": "evening",
-      "theme": "Saudi Arabia faces oil disruption from an Iraqi drone attack while BRICS leaders discuss global cooperation and AI.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Saudi Arabia shuts key oil pipeline after drone attack from Iraq"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Chinese leader Xi calls for cooperation on AI-powered industrial plan at BRICS summit"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Perplexity trusts GPT-6 Astra with end-to-end systems"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Zomato Starts Charging Cash-On-Delivery Customers Up To ₹21 Extra"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Terrorism, trade, tariffs & wars: What's in India's hard-won Brics declaration"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-12T18:01:18+05:30"
-    },
-    {
-      "date": "2026-09-12",
-      "slot": "evening",
-      "theme": "BRICS nations discuss global economic order while AI companies face scrutiny over misuse and new model releases.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Iran celebrates Houthis’ capture of Yemen’s Red Sea coast"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Anthropic CEO Dario Amodei calls for AI development slowdown"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic reports Yemen-based group used Claude AI for missile development"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI announces GPT-6 Astra for enterprise intelligence"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Flipkart Minutes achieves 4X YoY growth, expands to 150 cities"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "PM Modi pitches three 'mutuals' for India-China ties at BRICS"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Astronaut Anil Menon demonstrates health checkups in space"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-12T21:13:01+05:30"
-    },
-    {
       "date": "2026-09-13",
       "slot": "morning",
       "theme": "BRICS nations push for global South influence while OpenAI faces criticism for its new GPT-6 Astra model.",
@@ -11370,6 +11182,52 @@
         "YourStory"
       ],
       "sent_at": "2026-12-11T21:02:20+05:30"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "morning",
+      "theme": "OpenAI releases GPT-6.3 Astra while Indian tech startups face heavy IPO demand and geopolitical friction tests trade relations.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US-China Trade Strains Play Out Ahead of G20"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Karman Raises $320 Million for Data Center Cooling"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Launches GPT-6.3 Astra with Persistent Mode"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "InCred Holdings Closes IPO with 4.41X Oversubscription"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Haryana Issues Health Alert Following Suspicious Deaths"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-12T06:01:31+05:30"
     }
   ]
 }
