@@ -11228,6 +11228,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-12T06:01:31+05:30"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "evening",
+      "theme": "OpenAI launches GPT-6.3 Astra while Indian startups secure $410 million in weekly funding.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "Google updates SynthID Detector with C2PA metadata"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI releases GPT-6.3 Astra with native audio-video perception"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Indian startups raise $410 million in weekly funding led by Navi and Raphe mPhibr"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Nitric acid gas leak kills five workers at Chhatrapati Sambhajinagar industrial unit"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-12T11:30:25+05:30"
     }
   ]
 }
