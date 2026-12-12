@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Nvidia to lease Vera Rubin systems to regional cloud providers to block China diversion",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
-      "headline": "Google engineer resigns over AI weapons development and development pace",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
-      "headline": "Anthropic launches Claude Duet globally across 150 countries without waitlists",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
-      "headline": "Sachin Bansal-led Navi files DRHP with SEBI for ₹3,000 Cr IPO",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
-      "headline": "PM Modi and Czech Republic leadership finalize strategic defense partnership",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
-      "headline": "ESA prepares BepiColombo spacecraft for Mercury orbital insertion",
-      "sent_at": "2026-12-11T06:02:26.651848+00:00"
-    },
-    {
       "headline": "US AI Proposal Sparks Chinese Industry Backlash",
       "sent_at": "2026-12-11T12:31:40.677883+00:00"
     },
@@ -95,6 +71,22 @@
     {
       "headline": "Nitric acid gas leak kills five workers at Chhatrapati Sambhajinagar industrial unit",
       "sent_at": "2026-12-12T06:00:25.594800+00:00"
+    },
+    {
+      "headline": "US Senate passes stopgap funding bill to avert government shutdown",
+      "sent_at": "2026-12-12T12:31:25.789742+00:00"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra with native video and audio capabilities",
+      "sent_at": "2026-12-12T12:31:25.789742+00:00"
+    },
+    {
+      "headline": "Navi files draft IPO prospectus revealing Sachin Bansal holds 81% stake",
+      "sent_at": "2026-12-12T12:31:25.789742+00:00"
+    },
+    {
+      "headline": "President Droupadi Murmu gives assent to delimitation Bill linked to women's quota",
+      "sent_at": "2026-12-12T12:31:25.789742+00:00"
     }
   ]
 }

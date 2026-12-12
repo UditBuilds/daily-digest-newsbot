@@ -11268,6 +11268,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-12T11:30:25+05:30"
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "evening",
+      "theme": "OpenAI drops GPT-6.3 Astra to counter Anthropic as President Murmu enacts India's landmark women's reservation delimitation law.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Senate passes stopgap funding bill to avert government shutdown"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI launches GPT-6.3 Astra with native video and audio capabilities"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Navi files draft IPO prospectus revealing Sachin Bansal holds 81% stake"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "President Droupadi Murmu gives assent to delimitation Bill linked to women's quota"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-12T18:01:25+05:30"
     }
   ]
 }
