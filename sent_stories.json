@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Google updates SynthID Detector with C2PA metadata",
-      "sent_at": "2026-12-12T06:00:25.594800+00:00"
-    },
-    {
-      "headline": "OpenAI releases GPT-6.3 Astra with native audio-video perception",
-      "sent_at": "2026-12-12T06:00:25.594800+00:00"
-    },
-    {
-      "headline": "Indian startups raise $410 million in weekly funding led by Navi and Raphe mPhibr",
-      "sent_at": "2026-12-12T06:00:25.594800+00:00"
-    },
-    {
-      "headline": "Nitric acid gas leak kills five workers at Chhatrapati Sambhajinagar industrial unit",
-      "sent_at": "2026-12-12T06:00:25.594800+00:00"
-    },
-    {
-      "headline": "US Senate passes stopgap funding bill to avert government shutdown",
-      "sent_at": "2026-12-12T12:31:25.789742+00:00"
-    },
-    {
-      "headline": "OpenAI launches GPT-6.3 Astra with native video and audio capabilities",
-      "sent_at": "2026-12-12T12:31:25.789742+00:00"
-    },
-    {
-      "headline": "Navi files draft IPO prospectus revealing Sachin Bansal holds 81% stake",
-      "sent_at": "2026-12-12T12:31:25.789742+00:00"
-    },
-    {
-      "headline": "President Droupadi Murmu gives assent to delimitation Bill linked to women's quota",
-      "sent_at": "2026-12-12T12:31:25.789742+00:00"
-    },
-    {
       "headline": "Malaysia launches $18 billion China-backed East Coast Rail Link",
       "sent_at": "2026-12-12T14:58:35.696867+00:00"
     },
@@ -67,6 +35,14 @@
     {
       "headline": "Government Mandates SIM Binding For Messaging Apps by January 1",
       "sent_at": "2026-12-13T04:47:06.060840+00:00"
+    },
+    {
+      "headline": "Google DeepMind Releases AlphaFold Kinome with 154M Kinase Predictions Across 6 Species",
+      "sent_at": "2026-12-13T12:31:29.938339+00:00"
+    },
+    {
+      "headline": "India and Canada Sign Trade Pact Targeting $50 Billion in Bilateral Trade by 2030",
+      "sent_at": "2026-12-13T12:31:29.938339+00:00"
     }
   ]
 }

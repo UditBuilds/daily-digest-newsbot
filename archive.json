@@ -11327,6 +11327,34 @@
         "YourStory"
       ],
       "sent_at": "2026-12-13T10:17:06+05:30"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "evening",
+      "theme": "India and Canada seal a $50 billion bilateral trade pact while Google DeepMind drops 154 million kinase predictions.",
+      "stories": [
+        {
+          "category": "AI RELEASES",
+          "headline": "Google DeepMind Releases AlphaFold Kinome with 154M Kinase Predictions Across 6 Species"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "India and Canada Sign Trade Pact Targeting $50 Billion in Bilateral Trade by 2030"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Inc42",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-13T18:01:29+05:30"
     }
   ]
 }
