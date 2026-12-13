@@ -11355,6 +11355,43 @@
         "YourStory"
       ],
       "sent_at": "2026-12-13T18:01:29+05:30"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "evening",
+      "theme": "OpenAI drops GPT-6.3 Astra with 24-hour autonomy while India and Canada ink a massive $50B trade pact.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI Revenue Target Miss Sparks Industry Debate"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Launches GPT-6.3 Astra With 24-Hour Autonomous Execution"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "India and Canada Sign Pact Targeting $50B Bilateral Trade by 2030"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ISRO Opens Registration For START 2027 Space Science Program"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-13T19:12:45+05:30"
     }
   ]
 }
