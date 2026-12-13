@@ -11295,6 +11295,38 @@
         "YourStory"
       ],
       "sent_at": "2026-12-13T06:01:24+05:30"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "morning",
+      "theme": "OpenAI drops GPT-6.3 Astra while the Indian government forces messaging apps to implement strict SIM binding.",
+      "stories": [
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Releases GPT-6.3 Astra"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Government Mandates SIM Binding For Messaging Apps by January 1"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-13T10:17:06+05:30"
     }
   ]
 }
