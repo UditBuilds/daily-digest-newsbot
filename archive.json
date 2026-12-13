@@ -1,94 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-13",
-      "slot": "morning",
-      "theme": "BRICS nations push for global South influence while OpenAI faces criticism for its new GPT-6 Astra model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Houthis hit Saudi base amid renewed fighting with Yemen government forces"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "OpenAI’s Sam Altman says it would be ‘ill-advised’ to go public in 2026"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "GPT-6 Astra Users Say OpenAI's Newest Model Got Dumber. It Happened Before, Too"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "BRICS backs startup incubator network, considers innovation fund in New Delhi Declaration"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Brics hammers out joint declaration after India bridges Iran-UAE chasm"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-13T06:01:22+05:30"
-    },
-    {
-      "date": "2026-09-13",
-      "slot": "morning",
-      "theme": "India and Pakistan's water dispute escalates while OpenAI announces its next-gen model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "India-Pakistan water row deepens after Hague court ruling"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China bets on early port and power deals in Sudan to secure post-war economic edge"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "GPT-6 Astra: The next generation in intelligence for work"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "PM Modi Bats For A Cross-Border Corridor For BRICS Startups"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "BRICS Summit 2026 LIVE updates: Global leaders express concern about 'growing risks' of nuclear danger and conflict"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-13T10:37:30+05:30"
-    },
-    {
       "date": "2026-09-14",
       "slot": "morning",
       "theme": "China's intelligence chief warns of AI risks while OpenAI releases GPT-Live-1 for developers.",
@@ -11343,6 +11255,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-12T20:28:35+05:30"
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "morning",
+      "theme": "OpenAI drops GPT-6.3 Astra while the Indian government pushes messaging apps for strict SIM binding and seals a major trade pact with Canada.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "Ex-OpenAI and Anthropic Safety Insiders Lobby Lawmakers"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Launches GPT-6.3 Astra With Native Multimodal Features"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Government Mandates SIM Binding for Messaging Apps by January 1"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India and Canada Target $50 Billion Trade Deal With Zero Tariffs"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-13T06:01:24+05:30"
     }
   ]
 }
