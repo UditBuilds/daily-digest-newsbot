@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Malaysia launches $18 billion China-backed East Coast Rail Link",
-      "sent_at": "2026-12-12T14:58:35.696867+00:00"
-    },
-    {
-      "headline": "OpenAI releases GPT-6.3 Astra with native audio and video capabilities",
-      "sent_at": "2026-12-12T14:58:35.696867+00:00"
-    },
-    {
-      "headline": "Raphe mPhibr raises ₹200 Cr at a $2.25 billion valuation",
-      "sent_at": "2026-12-12T14:58:35.696867+00:00"
-    },
-    {
-      "headline": "Ex-OpenAI and Anthropic Safety Insiders Lobby Lawmakers",
-      "sent_at": "2026-12-13T00:31:24.805604+00:00"
-    },
-    {
-      "headline": "OpenAI Launches GPT-6.3 Astra With Native Multimodal Features",
-      "sent_at": "2026-12-13T00:31:24.805604+00:00"
-    },
-    {
-      "headline": "Government Mandates SIM Binding for Messaging Apps by January 1",
-      "sent_at": "2026-12-13T00:31:24.805604+00:00"
-    },
-    {
-      "headline": "India and Canada Target $50 Billion Trade Deal With Zero Tariffs",
-      "sent_at": "2026-12-13T00:31:24.805604+00:00"
-    },
-    {
       "headline": "OpenAI Releases GPT-6.3 Astra",
       "sent_at": "2026-12-13T04:47:06.060840+00:00"
     },
@@ -59,6 +31,22 @@
     {
       "headline": "ISRO Opens Registration For START 2027 Space Science Program",
       "sent_at": "2026-12-13T13:42:45.638771+00:00"
+    },
+    {
+      "headline": "G20 faces first summit without joint declaration as developing nations defy US",
+      "sent_at": "2026-12-14T00:31:28.692473+00:00"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra featuring audio, video, and 24-hour mode",
+      "sent_at": "2026-12-14T00:31:28.692473+00:00"
+    },
+    {
+      "headline": "OYO parent PRISM opens ₹3,350 Cr IPO on Dalal Street",
+      "sent_at": "2026-12-14T00:31:28.692473+00:00"
+    },
+    {
+      "headline": "BSF unearths 150-metre cross-border infiltration tunnel in Jammu and Kashmir's Samba",
+      "sent_at": "2026-12-14T00:31:28.692473+00:00"
     }
   ]
 }
