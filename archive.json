@@ -11226,6 +11226,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-14T06:01:28+05:30"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "theme": "Microsoft cloud outages ground hundreds of flights in India while OpenAI rolls out GPT-6.3 Astra with continuous audio-video capabilities.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "Microsoft Azure outage disrupts global regions and Indian domestic aviation"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI launches GPT-6.3 Astra featuring 24-hour persistent audio and video mode"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Meesho expands quick commerce footprint by acquiring Kirana Club"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Indian Air Force and rescue teams deploy to West Bengal coal mine disaster"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-14T09:25:13+05:30"
     }
   ]
 }
