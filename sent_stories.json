@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "OpenAI Releases GPT-6.3 Astra",
-      "sent_at": "2026-12-13T04:47:06.060840+00:00"
-    },
-    {
-      "headline": "Government Mandates SIM Binding For Messaging Apps by January 1",
-      "sent_at": "2026-12-13T04:47:06.060840+00:00"
-    },
-    {
-      "headline": "Google DeepMind Releases AlphaFold Kinome with 154M Kinase Predictions Across 6 Species",
-      "sent_at": "2026-12-13T12:31:29.938339+00:00"
-    },
-    {
-      "headline": "India and Canada Sign Trade Pact Targeting $50 Billion in Bilateral Trade by 2030",
-      "sent_at": "2026-12-13T12:31:29.938339+00:00"
-    },
-    {
       "headline": "OpenAI Revenue Target Miss Sparks Industry Debate",
       "sent_at": "2026-12-13T13:42:45.638771+00:00"
     },
@@ -63,6 +47,26 @@
     {
       "headline": "Indian Air Force and rescue teams deploy to West Bengal coal mine disaster",
       "sent_at": "2026-12-14T03:55:13.399762+00:00"
+    },
+    {
+      "headline": "British Prime Minister Andy Burnham accuses Russian intelligence of energy grid cyberattack",
+      "sent_at": "2026-12-14T12:31:36.654993+00:00"
+    },
+    {
+      "headline": "South Korea launches free sovereign AI service to challenge foreign tech monopolies",
+      "sent_at": "2026-12-14T12:31:36.654993+00:00"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra featuring 24-hour persistent mode and triple usage limits",
+      "sent_at": "2026-12-14T12:31:36.654993+00:00"
+    },
+    {
+      "headline": "Toy manufacturer Skillmatics raises ₹600 crore from Premji Invest and Sofina",
+      "sent_at": "2026-12-14T12:31:36.654993+00:00"
+    },
+    {
+      "headline": "China displays hardened aircraft shelters near border, escalating Indian defense concerns",
+      "sent_at": "2026-12-14T12:31:36.654993+00:00"
     }
   ]
 }

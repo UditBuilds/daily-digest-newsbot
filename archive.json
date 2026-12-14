@@ -11265,6 +11265,50 @@
         "YourStory"
       ],
       "sent_at": "2026-12-14T09:25:13+05:30"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "evening",
+      "theme": "OpenAI drops GPT-6.3 Astra while global security tensions rise across Nigeria, the UK, and India's borders.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "British Prime Minister Andy Burnham accuses Russian intelligence of energy grid cyberattack"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "South Korea launches free sovereign AI service to challenge foreign tech monopolies"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI launches GPT-6.3 Astra featuring 24-hour persistent mode and triple usage limits"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Toy manufacturer Skillmatics raises ₹600 crore from Premji Invest and Sofina"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "China displays hardened aircraft shelters near border, escalating Indian defense concerns"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-14T18:01:36+05:30"
     }
   ]
 }
