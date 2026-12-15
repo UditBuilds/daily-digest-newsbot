@@ -1,210 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-15",
-      "slot": "morning",
-      "theme": "Anthropic launches a new AI tool for financial advisors while India's government adjusts UPI rules and Amazon expands its logistics network.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Macklemore dropped from Ed Sheeran tour after 'Free Palestine' speech"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "OpenAI buys smartphone camera maker Glass Imaging for $300 million"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Pitches New Claude Tool for Financial Advisers"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Govt Notifies New Rules, No MDR For UPI Transactions Under ₹2,000"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Retail inflation surges to 8-month high of 4.8% in August"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Mercury Is Shrinking, and Faster Than We Thought"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google AI Blog",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Google News xAI Grok",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-15T06:01:23+05:30"
-    },
-    {
-      "date": "2026-09-15",
-      "slot": "morning",
-      "theme": "Google opens Anthropic's Claude to all engineers, while Nvidia's CEO discusses AI development with Trump.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Israeli Minister Threatens Filmmakers Over Gaza Documentary"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Nvidia CEO Jensen Huang Discusses AI Pace with Trump"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Google Opens Anthropic's Claude to All Engineers"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "NODWIN Gaming Expands into Mainstream Sports"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Air India CEO Summoned Over Immigration Lapse"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google AI Blog",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News xAI Grok",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-15T10:37:37+05:30"
-    },
-    {
-      "date": "2026-09-15",
-      "slot": "evening",
-      "theme": "Denmark accuses Russia of military aggression, while OpenAI and Anthropic release new AI models for enterprise.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Denmark says Russian frigate fired flares at helicopter"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Trump says AI safety fears a 'hoax' as he rejects calls for greater safeguards"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "GPT-6 Astra: The next generation in intelligence for work - OpenAI"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic launches new Claude AI finance tool: What traders, analysts need to know"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "SEBI Greenlights Lending Tech Startup Fibe’s ₹750 Cr+ IPO"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'Such gimmicks are not new': India on Pak raising bounty on Masood Azhar"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Space Wars 2026: US reveals \"space control weapons\" in orbit — Should NASA be concerned?"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-15T18:01:21+05:30"
-    },
-    {
-      "date": "2026-09-15",
-      "slot": "evening",
-      "theme": "US and China prepare for high-level talks while India's NPCI implements new UPI transaction fees.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Scott Bessent confirms weekend meeting with He Lifeng days before Xi’s US visit"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Meta expands subscription push with new AI-focused plans"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Releases Salesforce in Claude Plugin With 37 Sales Skills"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "NPCI Sets 0.4% MDR On P2M UPI Transactions Over ₹2,000"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Fee on UPI payments above Rs 2,000: Who pays and what changes for you"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Peculiar land bridge separates a pair of colorful lakes in Patagonia — Earth from space"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google AI Blog",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-15T22:41:45+05:30"
-    },
-    {
       "date": "2026-09-16",
       "slot": "morning",
       "theme": "US military confronts Iran over a sea drone, while Anthropic expands Claude's AI capabilities for small businesses and financial advisors.",
@@ -11309,6 +11105,47 @@
         "YourStory"
       ],
       "sent_at": "2026-12-14T18:01:36+05:30"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "morning",
+      "theme": "India and the US signed an interim trade deal at a 17% tariff rate during the G20 summit, while Nvidia backed Perplexity at a $35 billion valuation.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "India and US sign interim trade deal during G20 summit"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Perplexity reaches $35 billion valuation with Nvidia backing"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI releases Skydive for macOS desktop app"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "ixigo acquires majority stake in Yatra India for ₹1,408 crore"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-15T06:01:35+05:30"
     }
   ]
 }

@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "OpenAI Revenue Target Miss Sparks Industry Debate",
-      "sent_at": "2026-12-13T13:42:45.638771+00:00"
-    },
-    {
-      "headline": "OpenAI Launches GPT-6.3 Astra With 24-Hour Autonomous Execution",
-      "sent_at": "2026-12-13T13:42:45.638771+00:00"
-    },
-    {
-      "headline": "India and Canada Sign Pact Targeting $50B Bilateral Trade by 2030",
-      "sent_at": "2026-12-13T13:42:45.638771+00:00"
-    },
-    {
-      "headline": "ISRO Opens Registration For START 2027 Space Science Program",
-      "sent_at": "2026-12-13T13:42:45.638771+00:00"
-    },
-    {
-      "headline": "G20 faces first summit without joint declaration as developing nations defy US",
-      "sent_at": "2026-12-14T00:31:28.692473+00:00"
-    },
-    {
-      "headline": "OpenAI launches GPT-6.3 Astra featuring audio, video, and 24-hour mode",
-      "sent_at": "2026-12-14T00:31:28.692473+00:00"
-    },
-    {
-      "headline": "OYO parent PRISM opens ₹3,350 Cr IPO on Dalal Street",
-      "sent_at": "2026-12-14T00:31:28.692473+00:00"
-    },
-    {
-      "headline": "BSF unearths 150-metre cross-border infiltration tunnel in Jammu and Kashmir's Samba",
-      "sent_at": "2026-12-14T00:31:28.692473+00:00"
-    },
-    {
       "headline": "Microsoft Azure outage disrupts global regions and Indian domestic aviation",
       "sent_at": "2026-12-14T03:55:13.399762+00:00"
     },
@@ -67,6 +35,22 @@
     {
       "headline": "China displays hardened aircraft shelters near border, escalating Indian defense concerns",
       "sent_at": "2026-12-14T12:31:36.654993+00:00"
+    },
+    {
+      "headline": "India and US sign interim trade deal during G20 summit",
+      "sent_at": "2026-12-15T00:31:35.773701+00:00"
+    },
+    {
+      "headline": "Perplexity reaches $35 billion valuation with Nvidia backing",
+      "sent_at": "2026-12-15T00:31:35.773701+00:00"
+    },
+    {
+      "headline": "OpenAI releases Skydive for macOS desktop app",
+      "sent_at": "2026-12-15T00:31:35.773701+00:00"
+    },
+    {
+      "headline": "ixigo acquires majority stake in Yatra India for ₹1,408 crore",
+      "sent_at": "2026-12-15T00:31:35.773701+00:00"
     }
   ]
 }
