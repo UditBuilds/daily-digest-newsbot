@@ -11146,6 +11146,56 @@
         "YourStory"
       ],
       "sent_at": "2026-12-15T06:01:35+05:30"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "evening",
+      "theme": "Singapore positions ASEAN as a stable trade hub at the G20 while enterprise AI expands rapidly into Asian and desktop markets.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Singapore Prime Minister Lawrence Wong Pitches ASEAN as Open-Trade Alternative at G20"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Oracle Secures Full Funding for AI Data Center Build-Out Through 2030"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Expands Claude AI Reseller Network to South Korea and Japan"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Navi Captures 5.50% UPI Market Share in November as Competitors Slip"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India Excludes Dairy, Meat, and Cereals from US Tariff Concessions in Interim Trade Deal"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ISRO Opens Applications for Free START 2027 Space Science Training Program"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Indian Express India",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-15T15:44:20+05:30"
     }
   ]
 }
