@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "British Prime Minister Andy Burnham accuses Russian intelligence of energy grid cyberattack",
-      "sent_at": "2026-12-14T12:31:36.654993+00:00"
-    },
-    {
-      "headline": "South Korea launches free sovereign AI service to challenge foreign tech monopolies",
-      "sent_at": "2026-12-14T12:31:36.654993+00:00"
-    },
-    {
-      "headline": "OpenAI launches GPT-6.3 Astra featuring 24-hour persistent mode and triple usage limits",
-      "sent_at": "2026-12-14T12:31:36.654993+00:00"
-    },
-    {
-      "headline": "Toy manufacturer Skillmatics raises ₹600 crore from Premji Invest and Sofina",
-      "sent_at": "2026-12-14T12:31:36.654993+00:00"
-    },
-    {
-      "headline": "China displays hardened aircraft shelters near border, escalating Indian defense concerns",
-      "sent_at": "2026-12-14T12:31:36.654993+00:00"
-    },
-    {
       "headline": "India and US sign interim trade deal during G20 summit",
       "sent_at": "2026-12-15T00:31:35.773701+00:00"
     },
@@ -59,6 +39,30 @@
     {
       "headline": "ISRO Opens Applications for Free START 2027 Space Science Training Program",
       "sent_at": "2026-12-15T10:14:20.861885+00:00"
+    },
+    {
+      "headline": "Coal mine blast traps 57 workers in West Bengal",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "Oracle secures full funding for AI data center build-out through 2030",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "OpenAI launches voice-controlled computer agent",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "Atomberg Technologies IPO heavily oversubscribed on final day",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "Tribal protesters breach Chhattisgarh assembly during winter session",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "ISRO opens applications for START 2027 space science training",
+      "sent_at": "2026-12-15T12:31:40.567551+00:00"
     }
   ]
 }
