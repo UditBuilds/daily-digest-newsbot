@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "India and US sign interim trade deal during G20 summit",
-      "sent_at": "2026-12-15T00:31:35.773701+00:00"
-    },
-    {
-      "headline": "Perplexity reaches $35 billion valuation with Nvidia backing",
-      "sent_at": "2026-12-15T00:31:35.773701+00:00"
-    },
-    {
-      "headline": "OpenAI releases Skydive for macOS desktop app",
-      "sent_at": "2026-12-15T00:31:35.773701+00:00"
-    },
-    {
-      "headline": "ixigo acquires majority stake in Yatra India for ₹1,408 crore",
-      "sent_at": "2026-12-15T00:31:35.773701+00:00"
-    },
-    {
       "headline": "Singapore Prime Minister Lawrence Wong Pitches ASEAN as Open-Trade Alternative at G20",
       "sent_at": "2026-12-15T10:14:20.861885+00:00"
     },
@@ -63,6 +47,30 @@
     {
       "headline": "ISRO opens applications for START 2027 space science training",
       "sent_at": "2026-12-15T12:31:40.567551+00:00"
+    },
+    {
+      "headline": "Russia and Ukraine execute prisoner exchange in Belarus",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "Goodfire secures $200M funding round at $2.1B valuation",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "Google launches Flow creative agent preview",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "Yatra moves to delist from Nasdaq following ixigo acquisition",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "India finalizes interim US trade pact targeting $500 billion by 2030",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "NASA and Hubble reveal new imagery of star formation dark dust lanes",
+      "sent_at": "2026-12-16T00:31:36.031612+00:00"
     }
   ]
 }
