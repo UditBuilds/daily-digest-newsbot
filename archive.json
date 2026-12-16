@@ -11147,6 +11147,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-16T06:01:36+05:30"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "evening",
+      "theme": "Donald Trump and Xi Jinping spar over global AI guardrails at the G20 while Indian startups secure major funding rounds.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Trump and Xi discuss AI guardrails at G20 summit"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Anthropic deploys 43,000 AI workers for internal tasks"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Nykaa acquires 55% stake in Deepika Padukone's 82°E for ₹40 Cr"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "EU lifts export restrictions on ferrous scrap to India ahead of FTA"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Inc42",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-16T18:01:36+05:30"
     }
   ]
 }

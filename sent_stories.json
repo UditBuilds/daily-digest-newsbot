@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Singapore Prime Minister Lawrence Wong Pitches ASEAN as Open-Trade Alternative at G20",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
-      "headline": "Oracle Secures Full Funding for AI Data Center Build-Out Through 2030",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
-      "headline": "Anthropic Expands Claude AI Reseller Network to South Korea and Japan",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
-      "headline": "Navi Captures 5.50% UPI Market Share in November as Competitors Slip",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
-      "headline": "India Excludes Dairy, Meat, and Cereals from US Tariff Concessions in Interim Trade Deal",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
-      "headline": "ISRO Opens Applications for Free START 2027 Space Science Training Program",
-      "sent_at": "2026-12-15T10:14:20.861885+00:00"
-    },
-    {
       "headline": "Coal mine blast traps 57 workers in West Bengal",
       "sent_at": "2026-12-15T12:31:40.567551+00:00"
     },
@@ -71,6 +47,22 @@
     {
       "headline": "NASA and Hubble reveal new imagery of star formation dark dust lanes",
       "sent_at": "2026-12-16T00:31:36.031612+00:00"
+    },
+    {
+      "headline": "Trump and Xi discuss AI guardrails at G20 summit",
+      "sent_at": "2026-12-16T12:31:36.182575+00:00"
+    },
+    {
+      "headline": "Anthropic deploys 43,000 AI workers for internal tasks",
+      "sent_at": "2026-12-16T12:31:36.182575+00:00"
+    },
+    {
+      "headline": "Nykaa acquires 55% stake in Deepika Padukone's 82°E for ₹40 Cr",
+      "sent_at": "2026-12-16T12:31:36.182575+00:00"
+    },
+    {
+      "headline": "EU lifts export restrictions on ferrous scrap to India ahead of FTA",
+      "sent_at": "2026-12-16T12:31:36.182575+00:00"
     }
   ]
 }
