@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Trump and Xi discuss AI guardrails at G20 summit",
-      "sent_at": "2026-12-16T12:31:36.182575+00:00"
-    },
-    {
-      "headline": "Anthropic deploys 43,000 AI workers for internal tasks",
-      "sent_at": "2026-12-16T12:31:36.182575+00:00"
-    },
-    {
-      "headline": "Nykaa acquires 55% stake in Deepika Padukone's 82°E for ₹40 Cr",
-      "sent_at": "2026-12-16T12:31:36.182575+00:00"
-    },
-    {
-      "headline": "EU lifts export restrictions on ferrous scrap to India ahead of FTA",
-      "sent_at": "2026-12-16T12:31:36.182575+00:00"
-    },
-    {
       "headline": "Israeli Strike Kills Four UN Peacekeepers in Syria",
       "sent_at": "2026-12-16T21:18:31.120941+00:00"
     },
@@ -91,6 +75,22 @@
     {
       "headline": "PM Modi holds bilateral talks with Zelenskyy in Brussels",
       "sent_at": "2026-12-17T12:31:33.309884+00:00"
+    },
+    {
+      "headline": "US Congress overrides Trump veto on Epstein files act",
+      "sent_at": "2026-12-17T17:59:56.880174+00:00"
+    },
+    {
+      "headline": "Nvidia board summoned for public chip smuggling testimony",
+      "sent_at": "2026-12-17T17:59:56.880174+00:00"
+    },
+    {
+      "headline": "Artha India Ventures closes ₹619 Cr deeptech fund",
+      "sent_at": "2026-12-17T17:59:56.880174+00:00"
+    },
+    {
+      "headline": "Varanasi officials investigate SIR election forms found on food plates",
+      "sent_at": "2026-12-17T17:59:56.880174+00:00"
     }
   ]
 }
