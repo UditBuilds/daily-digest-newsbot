@@ -11183,6 +11183,43 @@
         "YourStory"
       ],
       "sent_at": "2026-12-17T11:49:55+05:30"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "evening",
+      "theme": "Prime Minister Modi meets Ukrainian President Zelenskyy in Brussels while global AI giants OpenAI and Google drop competing models.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Philippine Senate impeaches Vice President Sara Duterte"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Artha India Ventures closes ₹619 Cr deeptech fund"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "PM Modi holds bilateral talks with Zelenskyy in Brussels"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-17T18:01:33+05:30"
     }
   ]
 }
