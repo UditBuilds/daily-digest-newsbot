@@ -11136,6 +11136,53 @@
         "YourStory"
       ],
       "sent_at": "2026-12-17T06:01:36+05:30"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "evening",
+      "theme": "Elon Musk's Starlink expands its India footprint while global regulators crack down on enterprise AI standards.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Trump Vetoes Epstein Files Bill"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Google Launches Titanium Cyber Model"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Starlink Seeks India Spectrum Trial"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India-EU Free Trade Agreement Advance"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "First Commercial Mars Orbiter Planned"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-17T11:49:55+05:30"
     }
   ]
 }
