@@ -1,153 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-17",
-      "slot": "morning",
-      "theme": "The US Federal Reserve raises interest rates despite Trump's opposition, while Anthropic expands Claude's capabilities for enterprise users.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US Federal Reserve raises interest rates for first time in 3 years, irking Trump"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Your AI agents can now control your Google Home devices"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Novo Nordisk Will Use Anthropic’s Claude for Drug Research"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Peak XV Partners Sells Groww Shares Worth ₹1,756.2 Cr"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Govt lowers export levies on petrol, diesel and aviation turbine fuel"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "The universe's most extreme dead stars can form from vampire white dwarfs — and scientists finally know how"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-17T06:01:17+05:30"
-    },
-    {
-      "date": "2026-09-17",
-      "slot": "morning",
-      "theme": "EU seeks closer ties with Canada, while Anthropic and OpenAI release new AI models for enterprise use.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "EU's von der Leyen wants Canada to become bloc's first associate member"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Merges Chat And Cowork, Claude Now Decides For You"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "GPT-6 Astra: The next generation in intelligence for work"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "PhonePe Eyes 2027 IPO"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'Committed to ensuring energy security': India reacts as 100% Trump tariff looms"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News Mistral",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-17T10:35:52+05:30"
-    },
-    {
-      "date": "2026-09-17",
-      "slot": "evening",
-      "theme": "China urges Iran to de-escalate Houthi attacks while Huawei accelerates its AI chip development to challenge Nvidia.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump will personally greet Xi Jinping at Joint Base Andrews"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Huawei plans Q1 2027 launch of new Ascend 960DT AI chip to compete with Nvidia"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic launches Docs and Slides to make Claude AI stickier"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Applied Materials commits $5 billion to boost India’s semiconductor ecosystem"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "China asks Iran to rein in Houthis after Saudi Arabia seeks help"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Scientists discover Elias, the youngest exoplanet on record"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-17T22:41:52+05:30"
-    },
-    {
       "date": "2026-09-18",
       "slot": "morning",
       "theme": "The US sells F-35 jets to Saudi Arabia despite Israeli concerns, while Anthropic's Claude AI takes on its own development work.",
@@ -11232,6 +11085,57 @@
         "YourStory"
       ],
       "sent_at": "2026-12-17T02:48:31+05:30"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "morning",
+      "theme": "US lawmakers ban Chinese vehicles through 2042 while India and the EU finalize a landmark trade pact securing preferential market access across 97% of tariff lines.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Senate Passes Ban on Chinese Vehicles Through 2042"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Google Launches Gemini Titanium for Cybersecurity Defense"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Google Unveils Gemini Titanium for Frontier Cyber Defense"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Kwality Wall’s Acquires 63.7% Stake in Go Zero at ₹600 Cr Valuation"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India and EU Finalize Landmark Trade Pact Covering 97% of Tariff Lines"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA Hubble Space Telescope Captures Supernova Explosion"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-17T06:01:36+05:30"
     }
   ]
 }
