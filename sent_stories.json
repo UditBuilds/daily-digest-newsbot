@@ -1,50 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Israeli Strike Kills Four UN Peacekeepers in Syria",
-      "sent_at": "2026-12-16T21:18:31.120941+00:00"
-    },
-    {
-      "headline": "Four US States Sue Major AI Labs Over Ultrahazardous Tech",
-      "sent_at": "2026-12-16T21:18:31.120941+00:00"
-    },
-    {
-      "headline": "Rapido Expands Commission-Free Food Delivery App Ownly to 8 New Cities",
-      "sent_at": "2026-12-16T21:18:31.120941+00:00"
-    },
-    {
-      "headline": "India and EU Sign Landmark Free Trade Agreement",
-      "sent_at": "2026-12-16T21:18:31.120941+00:00"
-    },
-    {
-      "headline": "NASA’s Hubble Space Telescope Captures Supernova Explosion",
-      "sent_at": "2026-12-16T21:18:31.120941+00:00"
-    },
-    {
-      "headline": "US Senate Passes Ban on Chinese Vehicles Through 2042",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
-      "headline": "Google Launches Gemini Titanium for Cybersecurity Defense",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
-      "headline": "Google Unveils Gemini Titanium for Frontier Cyber Defense",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
-      "headline": "Kwality Wall’s Acquires 63.7% Stake in Go Zero at ₹600 Cr Valuation",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
-      "headline": "India and EU Finalize Landmark Trade Pact Covering 97% of Tariff Lines",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
-      "headline": "NASA Hubble Space Telescope Captures Supernova Explosion",
-      "sent_at": "2026-12-17T00:31:36.178474+00:00"
-    },
-    {
       "headline": "Trump Vetoes Epstein Files Bill",
       "sent_at": "2026-12-17T06:19:55.378842+00:00"
     },
@@ -91,6 +47,30 @@
     {
       "headline": "Varanasi officials investigate SIR election forms found on food plates",
       "sent_at": "2026-12-17T17:59:56.880174+00:00"
+    },
+    {
+      "headline": "US Congress Overrides Trump Veto on Epstein Files",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
+    },
+    {
+      "headline": "Mistral Launches Open-Weight Models to Challenge Competitors",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
+    },
+    {
+      "headline": "Anthropic Releases Biology Hypothesis Dataset with $100M Testing Fund",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
+    },
+    {
+      "headline": "Apple Partners With Servify for India Self-Service Repairs",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
+    },
+    {
+      "headline": "Reliance and ONGC Videsh Partner on Venezuelan Oil Project",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
+    },
+    {
+      "headline": "Scientists Send Human Brain Tissue to Space for Alzheimer's Study",
+      "sent_at": "2026-12-18T00:31:57.025739+00:00"
     }
   ]
 }
