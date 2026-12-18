@@ -11170,6 +11170,54 @@
         "YourStory"
       ],
       "sent_at": "2026-12-18T11:13:31+05:30"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "evening",
+      "theme": "Israel maintains its Gaza blockade as freezing temperatures prove fatal, while French AI startup Mistral and Indian fintech CRED make aggressive moves to capture market share.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Blume Ventures closes Fund V at ₹2,400 Cr to back Indian deeptech"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral AI launches Mistral 5 Flash and Nano open-weight models"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "CRED slashes FY26 operating losses by 46% to ₹159 Cr"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Atomberg shares surge 40% above IPO price on National Stock Exchange"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News D2C Funding",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Indian Express India",
+        "Reuters World",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-18T18:01:49+05:30"
     }
   ]
 }
