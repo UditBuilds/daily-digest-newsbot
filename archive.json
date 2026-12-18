@@ -11119,6 +11119,57 @@
         "YourStory"
       ],
       "sent_at": "2026-12-18T06:01:57+05:30"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "morning",
+      "theme": "China challenges global currency norms while Mistral and Anthropic escalate the open and voice AI race.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "China accelerates yuan internationalization amid global trade tensions"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Indian deep tech funding drops 53% as VCs tighten risk criteria"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral releases two open-weight models to counter Chinese open-source dominance"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Sugar.fit secures $17 million from Bertelsmann to scale diabetes care"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "West Bengal coal mine explosion death toll reaches 42 as rescue operations continue"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Astronomer analyzes 1.5 billion orbits to locate biblical Star of Bethlehem"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-18T11:13:31+05:30"
     }
   ]
 }
