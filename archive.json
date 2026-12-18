@@ -11218,6 +11218,60 @@
         "YourStory"
       ],
       "sent_at": "2026-12-18T18:01:49+05:30"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "evening",
+      "theme": "Ukraine hits the Kerch Bridge while OpenAI launches live video chat and Blume Ventures closes a ₹2,400 Cr fund.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Ukraine Strikes Kerch Bridge Again"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Huawei Targets 2 Million AI Chips"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Launches GPT-Live-1.2"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Blume Ventures Closes Fund V at ₹2,400 Cr"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "IAF Agrees to Induct 25 Tejas Mark 1A Jets"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "China Begins Work on Underwater Station Mother Ship"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News D2C Funding",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News India Startups",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-18T23:17:57+05:30"
     }
   ]
 }
