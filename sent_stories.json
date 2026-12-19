@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Congress Overrides Trump Veto on Epstein Files",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
-      "headline": "Mistral Launches Open-Weight Models to Challenge Competitors",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
-      "headline": "Anthropic Releases Biology Hypothesis Dataset with $100M Testing Fund",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
-      "headline": "Apple Partners With Servify for India Self-Service Repairs",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
-      "headline": "Reliance and ONGC Videsh Partner on Venezuelan Oil Project",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
-      "headline": "Scientists Send Human Brain Tissue to Space for Alzheimer's Study",
-      "sent_at": "2026-12-18T00:31:57.025739+00:00"
-    },
-    {
       "headline": "China accelerates yuan internationalization amid global trade tensions",
       "sent_at": "2026-12-18T05:43:31.574493+00:00"
     },
@@ -115,6 +91,22 @@
     {
       "headline": "South Sudan moves to establish its first national space science laboratory",
       "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "Trump Ties US Troop Presence in South Korea to Trade Deficit",
+      "sent_at": "2026-12-19T05:33:46.637795+00:00"
+    },
+    {
+      "headline": "FTC and DOJ Enforce Strict Antitrust Review for Reverse Acquihires",
+      "sent_at": "2026-12-19T05:33:46.637795+00:00"
+    },
+    {
+      "headline": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
+      "sent_at": "2026-12-19T05:33:46.637795+00:00"
+    },
+    {
+      "headline": "Truecaller Agrees to Acquire Bengaluru AI Startup TaskGenie",
+      "sent_at": "2026-12-19T05:33:46.637795+00:00"
     }
   ]
 }

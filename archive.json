@@ -11124,6 +11124,47 @@
         "YourStory"
       ],
       "sent_at": "2026-12-19T06:01:37+05:30"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "morning",
+      "theme": "Donald Trump links US troop presence in South Korea to trade deficits while OpenAI drops GPT-Live-1.2 with full-duplex video.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Trump Ties US Troop Presence in South Korea to Trade Deficit"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "FTC and DOJ Enforce Strict Antitrust Review for Reverse Acquihires"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Truecaller Agrees to Acquire Bengaluru AI Startup TaskGenie"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-19T11:03:46+05:30"
     }
   ]
 }
