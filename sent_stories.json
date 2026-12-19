@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "China accelerates yuan internationalization amid global trade tensions",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
-      "headline": "Indian deep tech funding drops 53% as VCs tighten risk criteria",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
-      "headline": "Mistral releases two open-weight models to counter Chinese open-source dominance",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
-      "headline": "Sugar.fit secures $17 million from Bertelsmann to scale diabetes care",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
-      "headline": "West Bengal coal mine explosion death toll reaches 42 as rescue operations continue",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
-      "headline": "Astronomer analyzes 1.5 billion orbits to locate biblical Star of Bethlehem",
-      "sent_at": "2026-12-18T05:43:31.574493+00:00"
-    },
-    {
       "headline": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
       "sent_at": "2026-12-18T12:31:49.902893+00:00"
     },
@@ -107,6 +83,26 @@
     {
       "headline": "Truecaller Agrees to Acquire Bengaluru AI Startup TaskGenie",
       "sent_at": "2026-12-19T05:33:46.637795+00:00"
+    },
+    {
+      "headline": "Israel Launches Major Military Operation Across Occupied West Bank",
+      "sent_at": "2026-12-19T12:31:42.253386+00:00"
+    },
+    {
+      "headline": "Google DeepMind Researcher Neel Nanda Resigns Over AI Safety Pace",
+      "sent_at": "2026-12-19T12:31:42.253386+00:00"
+    },
+    {
+      "headline": "Anthropic Restricts Claude From LLM Pretraining Research",
+      "sent_at": "2026-12-19T12:31:42.253386+00:00"
+    },
+    {
+      "headline": "Battery Smart Files DRHP With SEBI For ₹1,650 Cr IPO",
+      "sent_at": "2026-12-19T12:31:42.253386+00:00"
+    },
+    {
+      "headline": "Four Jaish-e-Mohammad Associates Arrested In Pulwama With Arms And Grenades",
+      "sent_at": "2026-12-19T12:31:42.253386+00:00"
     }
   ]
 }
