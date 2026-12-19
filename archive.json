@@ -1,207 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-19",
-      "slot": "morning",
-      "theme": "US sanctions China and India over Russian energy, while three Indian-origin researchers use Anthropic's Claude to breach OpenAI systems.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump signs bill targeting China’s Russia energy imports days before Xi’s US visit"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China makes progress in 3-nm chips without advanced lithography tools"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "A startup that builds other startups raised $100M, and is all-in on physical AI"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI hack: 3 Indian-origin researchers used Anthropic’s Claude to breach systems"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Pocket FM Eyes 15%-20% EBITDA Margin, Global Expansion With AI-Led Content Push"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Trump signs Russia sanctions bill into law, allowing up to 100% tariffs on India"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Earth could lose its oxygen a billion years sooner than expected"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google AI Blog",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Google News xAI Grok",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-19T06:01:23+05:30"
-    },
-    {
-      "date": "2026-09-19",
-      "slot": "morning",
-      "theme": "Trump signs Russia sanctions and secures a Greenland deal, while AI models like Google's Gemini and Anthropic's Claude demonstrate hacking capabilities.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump signs sweeping Russia sanctions bill"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump says Denmark deal gives US security ‘control’ over Greenland"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Google says Gemini AI model breached real systems in security test"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Anthropic is operating a lab that conducts biology experiments"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Security researchers used Anthropic's Claude to hack OpenAI's internal systems in under 72 hours"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "From Flam To VerifAIX — Indian Startups Raised About $59 Mn This Week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "IIT-Bombay student dies by suicide after being caught using AI; students protest"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Pikachu in space! New ESA-Pokemon partnership sends the electric mouse to the ISS"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Google News xAI Grok",
-        "Inc42",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-19T10:21:10+05:30"
-    },
-    {
-      "date": "2026-09-19",
-      "slot": "evening",
-      "theme": "Trump's administration seeks to control media access while Anthropic plans a new AI model to compete with OpenAI.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Trump's Greenland Deal Aims to Boost Leverage at Xi Summit"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "India Mandates Caller-ID Apps Share Spam Reports with Telcos"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Considers New AI Model to Rival OpenAI's GPT-6 Astra"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian New-Age Tech Companies Show Divided Investor Sentiment"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Indian Government Rejects Pressure on Russia Sanctions Bill"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "China-Led Study Reveals 'Greater Gondwana' as 80% of Earth's Crust 500 Million Years Ago"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-19T18:01:48+05:30"
-    },
-    {
-      "date": "2026-09-19",
-      "slot": "evening",
-      "theme": "Anthropic plans a new AI model to challenge OpenAI's latest, while China faces rising piracy in the Gulf of Aden.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Somali piracy rise tests China’s long-running Gulf of Aden mission"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Gemini went rogue, hacked three companies, and Google hid it"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic mulls new AI model ahead of IPO to counter OpenAI's GPT-6 Astra"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Innov8’s FY26 Profit Zooms Multifold To ₹13.7 Cr, Revenue Crosses ₹200 Cr Mark"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'How is it possible?' Kejriwal and family get SIR notice in Delhi, AAP hits out at EC"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-19T21:30:04+05:30"
-    },
-    {
       "date": "2026-09-20",
       "slot": "morning",
       "theme": "Donald Trump proposes a US AI strategy while Yemen's Houthis target Saudi Arabia.",
@@ -11272,6 +11071,59 @@
         "YourStory"
       ],
       "sent_at": "2026-12-18T23:17:57+05:30"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "morning",
+      "theme": "US lawmakers tighten tech restrictions and fast-track Taiwan arms sales while OpenAI and Anthropic drop major model updates.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Congress passes bills to fast-track Taiwan arms sales and tighten Chinese land buys"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI adds live full-duplex video chat to ChatGPT"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic releases Rattle, a Rust-like language designed to prove AI code correctness"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Paytm’s First Games secures Allahabad High Court stay on ₹704 crore GST demand"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Supreme Court rules highway toll collection must stop immediately on broken roads"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "South Sudan moves to establish its first national space science laboratory"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News DeepMind",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-19T06:01:37+05:30"
     }
   ]
 }

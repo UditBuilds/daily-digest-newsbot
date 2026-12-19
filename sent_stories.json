@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Congress overrides Trump veto on Epstein files act",
-      "sent_at": "2026-12-17T17:59:56.880174+00:00"
-    },
-    {
-      "headline": "Nvidia board summoned for public chip smuggling testimony",
-      "sent_at": "2026-12-17T17:59:56.880174+00:00"
-    },
-    {
-      "headline": "Artha India Ventures closes ₹619 Cr deeptech fund",
-      "sent_at": "2026-12-17T17:59:56.880174+00:00"
-    },
-    {
-      "headline": "Varanasi officials investigate SIR election forms found on food plates",
-      "sent_at": "2026-12-17T17:59:56.880174+00:00"
-    },
-    {
       "headline": "US Congress Overrides Trump Veto on Epstein Files",
       "sent_at": "2026-12-18T00:31:57.025739+00:00"
     },
@@ -107,6 +91,30 @@
     {
       "headline": "China Begins Work on Underwater Station Mother Ship",
       "sent_at": "2026-12-18T17:47:57.136545+00:00"
+    },
+    {
+      "headline": "US Congress passes bills to fast-track Taiwan arms sales and tighten Chinese land buys",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "OpenAI adds live full-duplex video chat to ChatGPT",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "Anthropic releases Rattle, a Rust-like language designed to prove AI code correctness",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "Paytm’s First Games secures Allahabad High Court stay on ₹704 crore GST demand",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "Supreme Court rules highway toll collection must stop immediately on broken roads",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
+    },
+    {
+      "headline": "South Sudan moves to establish its first national space science laboratory",
+      "sent_at": "2026-12-19T00:31:37.172430+00:00"
     }
   ]
 }
