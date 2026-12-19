@@ -11208,6 +11208,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-19T18:01:42+05:30"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "evening",
+      "theme": "Battery Smart files a ₹1,650 Cr IPO while Mistral drops new Nvidia-powered AI models and Anthropic restricts Claude research.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Romania Accuses Russia of Black Sea Drone Strikes"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Mistral Releases Mistral 5 Nano and Flash Models Built With Nvidia"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Battery Smart Files DRHP for ₹1,650 Cr IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India Seals ODI Series 2-1 Against Sri Lanka in Ahmedabad"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-19T22:44:39+05:30"
     }
   ]
 }

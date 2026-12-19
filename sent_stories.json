@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-      "sent_at": "2026-12-18T12:31:49.902893+00:00"
-    },
-    {
-      "headline": "Blume Ventures closes Fund V at ₹2,400 Cr to back Indian deeptech",
-      "sent_at": "2026-12-18T12:31:49.902893+00:00"
-    },
-    {
-      "headline": "Mistral AI launches Mistral 5 Flash and Nano open-weight models",
-      "sent_at": "2026-12-18T12:31:49.902893+00:00"
-    },
-    {
-      "headline": "CRED slashes FY26 operating losses by 46% to ₹159 Cr",
-      "sent_at": "2026-12-18T12:31:49.902893+00:00"
-    },
-    {
-      "headline": "Atomberg shares surge 40% above IPO price on National Stock Exchange",
-      "sent_at": "2026-12-18T12:31:49.902893+00:00"
-    },
-    {
       "headline": "Ukraine Strikes Kerch Bridge Again",
       "sent_at": "2026-12-18T17:47:57.136545+00:00"
     },
@@ -103,6 +83,22 @@
     {
       "headline": "Four Jaish-e-Mohammad Associates Arrested In Pulwama With Arms And Grenades",
       "sent_at": "2026-12-19T12:31:42.253386+00:00"
+    },
+    {
+      "headline": "Romania Accuses Russia of Black Sea Drone Strikes",
+      "sent_at": "2026-12-19T17:14:39.828445+00:00"
+    },
+    {
+      "headline": "Mistral Releases Mistral 5 Nano and Flash Models Built With Nvidia",
+      "sent_at": "2026-12-19T17:14:39.828445+00:00"
+    },
+    {
+      "headline": "Battery Smart Files DRHP for ₹1,650 Cr IPO",
+      "sent_at": "2026-12-19T17:14:39.828445+00:00"
+    },
+    {
+      "headline": "India Seals ODI Series 2-1 Against Sri Lanka in Ahmedabad",
+      "sent_at": "2026-12-19T17:14:39.828445+00:00"
     }
   ]
 }
