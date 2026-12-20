@@ -11199,6 +11199,40 @@
         "YourStory"
       ],
       "sent_at": "2026-12-20T18:01:42+05:30"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "evening",
+      "theme": "Bangladesh deploys security forces as Sheikh Hasina rallies supporters while Andhra Pradesh builds a Rs 1,076 crore PCB facility.",
+      "stories": [
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Andhra Pradesh builds India's largest electronics components plant"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Bangladesh deploys thousands of security personnel after clashes kill eight"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India National",
+        "Google News Mistral",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-20T22:57:32+05:30"
     }
   ]
 }

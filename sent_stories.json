@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Israel Launches Major Military Operation Across Occupied West Bank",
-      "sent_at": "2026-12-19T12:31:42.253386+00:00"
-    },
-    {
-      "headline": "Google DeepMind Researcher Neel Nanda Resigns Over AI Safety Pace",
-      "sent_at": "2026-12-19T12:31:42.253386+00:00"
-    },
-    {
-      "headline": "Anthropic Restricts Claude From LLM Pretraining Research",
-      "sent_at": "2026-12-19T12:31:42.253386+00:00"
-    },
-    {
-      "headline": "Battery Smart Files DRHP With SEBI For ₹1,650 Cr IPO",
-      "sent_at": "2026-12-19T12:31:42.253386+00:00"
-    },
-    {
-      "headline": "Four Jaish-e-Mohammad Associates Arrested In Pulwama With Arms And Grenades",
-      "sent_at": "2026-12-19T12:31:42.253386+00:00"
-    },
-    {
-      "headline": "Romania Accuses Russia of Black Sea Drone Strikes",
-      "sent_at": "2026-12-19T17:14:39.828445+00:00"
-    },
-    {
-      "headline": "Mistral Releases Mistral 5 Nano and Flash Models Built With Nvidia",
-      "sent_at": "2026-12-19T17:14:39.828445+00:00"
-    },
-    {
-      "headline": "Battery Smart Files DRHP for ₹1,650 Cr IPO",
-      "sent_at": "2026-12-19T17:14:39.828445+00:00"
-    },
-    {
-      "headline": "India Seals ODI Series 2-1 Against Sri Lanka in Ahmedabad",
-      "sent_at": "2026-12-19T17:14:39.828445+00:00"
-    },
-    {
       "headline": "Israel Anti-Government Protests Turn Violent in Tel Aviv",
       "sent_at": "2026-12-20T00:31:36.348042+00:00"
     },
@@ -95,6 +59,14 @@
     {
       "headline": "Thousands of tech professionals return to India",
       "sent_at": "2026-12-20T12:31:42.112301+00:00"
+    },
+    {
+      "headline": "Andhra Pradesh builds India's largest electronics components plant",
+      "sent_at": "2026-12-20T17:27:32.277312+00:00"
+    },
+    {
+      "headline": "Bangladesh deploys thousands of security personnel after clashes kill eight",
+      "sent_at": "2026-12-20T17:27:32.277312+00:00"
     }
   ]
 }
