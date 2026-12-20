@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Congress passes bills to fast-track Taiwan arms sales and tighten Chinese land buys",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
-      "headline": "OpenAI adds live full-duplex video chat to ChatGPT",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
-      "headline": "Anthropic releases Rattle, a Rust-like language designed to prove AI code correctness",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
-      "headline": "Paytm’s First Games secures Allahabad High Court stay on ₹704 crore GST demand",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
-      "headline": "Supreme Court rules highway toll collection must stop immediately on broken roads",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
-      "headline": "South Sudan moves to establish its first national space science laboratory",
-      "sent_at": "2026-12-19T00:31:37.172430+00:00"
-    },
-    {
       "headline": "Trump Ties US Troop Presence in South Korea to Trade Deficit",
       "sent_at": "2026-12-19T05:33:46.637795+00:00"
     },
@@ -95,6 +71,30 @@
     {
       "headline": "Supreme Court Resolves 25-Year Pension Dispute Between Two Claimants",
       "sent_at": "2026-12-20T00:31:36.348042+00:00"
+    },
+    {
+      "headline": "India invites Sri Lanka president as Republic Day chief guest",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "FAA air traffic controllers report disruption from SMART AI rollout",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "Anthropic blocks Claude from pretraining research in new Opus model",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "Delhivery opens largest Nagpur gateway to scale central India logistics",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "TCS CTO calls post-quantum encryption upgrade India's Y2K moment",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "Chinese archaeologists unearth 10,000-year-old marine civilization relics",
+      "sent_at": "2026-12-20T05:28:28.644821+00:00"
     }
   ]
 }
