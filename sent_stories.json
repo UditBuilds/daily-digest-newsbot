@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Ukraine Strikes Kerch Bridge Again",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
-      "headline": "Huawei Targets 2 Million AI Chips",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
-      "headline": "OpenAI Launches GPT-Live-1.2",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
-      "headline": "Blume Ventures Closes Fund V at ₹2,400 Cr",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
-      "headline": "IAF Agrees to Induct 25 Tejas Mark 1A Jets",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
-      "headline": "China Begins Work on Underwater Station Mother Ship",
-      "sent_at": "2026-12-18T17:47:57.136545+00:00"
-    },
-    {
       "headline": "US Congress passes bills to fast-track Taiwan arms sales and tighten Chinese land buys",
       "sent_at": "2026-12-19T00:31:37.172430+00:00"
     },
@@ -99,6 +75,26 @@
     {
       "headline": "India Seals ODI Series 2-1 Against Sri Lanka in Ahmedabad",
       "sent_at": "2026-12-19T17:14:39.828445+00:00"
+    },
+    {
+      "headline": "Israel Anti-Government Protests Turn Violent in Tel Aviv",
+      "sent_at": "2026-12-20T00:31:36.348042+00:00"
+    },
+    {
+      "headline": "FAA Air Traffic Controllers Protest Rapid AI Tool Integration",
+      "sent_at": "2026-12-20T00:31:36.348042+00:00"
+    },
+    {
+      "headline": "Anthropic Blocks Claude From Pretraining Research in Next Opus Model",
+      "sent_at": "2026-12-20T00:31:36.348042+00:00"
+    },
+    {
+      "headline": "PhysicsWallah Acquires 30% Stake in College Vidya for ₹60 Crore",
+      "sent_at": "2026-12-20T00:31:36.348042+00:00"
+    },
+    {
+      "headline": "Supreme Court Resolves 25-Year Pension Dispute Between Two Claimants",
+      "sent_at": "2026-12-20T00:31:36.348042+00:00"
     }
   ]
 }
