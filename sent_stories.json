@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Trump Ties US Troop Presence in South Korea to Trade Deficit",
-      "sent_at": "2026-12-19T05:33:46.637795+00:00"
-    },
-    {
-      "headline": "FTC and DOJ Enforce Strict Antitrust Review for Reverse Acquihires",
-      "sent_at": "2026-12-19T05:33:46.637795+00:00"
-    },
-    {
-      "headline": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
-      "sent_at": "2026-12-19T05:33:46.637795+00:00"
-    },
-    {
-      "headline": "Truecaller Agrees to Acquire Bengaluru AI Startup TaskGenie",
-      "sent_at": "2026-12-19T05:33:46.637795+00:00"
-    },
-    {
       "headline": "Israel Launches Major Military Operation Across Occupied West Bank",
       "sent_at": "2026-12-19T12:31:42.253386+00:00"
     },
@@ -95,6 +79,22 @@
     {
       "headline": "Chinese archaeologists unearth 10,000-year-old marine civilization relics",
       "sent_at": "2026-12-20T05:28:28.644821+00:00"
+    },
+    {
+      "headline": "OpenAI solves mathematical challenge",
+      "sent_at": "2026-12-20T12:31:42.112301+00:00"
+    },
+    {
+      "headline": "OpenAI releases GPT-6.3 Astra",
+      "sent_at": "2026-12-20T12:31:42.112301+00:00"
+    },
+    {
+      "headline": "Andhra Pradesh builds electronics PCB plant",
+      "sent_at": "2026-12-20T12:31:42.112301+00:00"
+    },
+    {
+      "headline": "Thousands of tech professionals return to India",
+      "sent_at": "2026-12-20T12:31:42.112301+00:00"
     }
   ]
 }
