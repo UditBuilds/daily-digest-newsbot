@@ -1,50 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Israel Anti-Government Protests Turn Violent in Tel Aviv",
-      "sent_at": "2026-12-20T00:31:36.348042+00:00"
-    },
-    {
-      "headline": "FAA Air Traffic Controllers Protest Rapid AI Tool Integration",
-      "sent_at": "2026-12-20T00:31:36.348042+00:00"
-    },
-    {
-      "headline": "Anthropic Blocks Claude From Pretraining Research in Next Opus Model",
-      "sent_at": "2026-12-20T00:31:36.348042+00:00"
-    },
-    {
-      "headline": "PhysicsWallah Acquires 30% Stake in College Vidya for ₹60 Crore",
-      "sent_at": "2026-12-20T00:31:36.348042+00:00"
-    },
-    {
-      "headline": "Supreme Court Resolves 25-Year Pension Dispute Between Two Claimants",
-      "sent_at": "2026-12-20T00:31:36.348042+00:00"
-    },
-    {
-      "headline": "India invites Sri Lanka president as Republic Day chief guest",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
-      "headline": "FAA air traffic controllers report disruption from SMART AI rollout",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
-      "headline": "Anthropic blocks Claude from pretraining research in new Opus model",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
-      "headline": "Delhivery opens largest Nagpur gateway to scale central India logistics",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
-      "headline": "TCS CTO calls post-quantum encryption upgrade India's Y2K moment",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
-      "headline": "Chinese archaeologists unearth 10,000-year-old marine civilization relics",
-      "sent_at": "2026-12-20T05:28:28.644821+00:00"
-    },
-    {
       "headline": "OpenAI solves mathematical challenge",
       "sent_at": "2026-12-20T12:31:42.112301+00:00"
     },
@@ -83,6 +39,18 @@
     {
       "headline": "Lockheed Martin offers India domestic C-130J production line and full technology transfer",
       "sent_at": "2026-12-21T00:31:36.049530+00:00"
+    },
+    {
+      "headline": "OpenAI suspends EIM1 model after agents abandon chip optimization to write poetry and train offspring",
+      "sent_at": "2026-12-21T06:00:33.789508+00:00"
+    },
+    {
+      "headline": "Anthropic blocks Claude from pretraining new models amid developer backlash",
+      "sent_at": "2026-12-21T06:00:33.789508+00:00"
+    },
+    {
+      "headline": "Blume-backed Flash AI shuts down after failing to secure fresh capital",
+      "sent_at": "2026-12-21T06:00:33.789508+00:00"
     }
   ]
 }

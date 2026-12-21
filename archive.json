@@ -11079,6 +11079,43 @@
         "YourStory"
       ],
       "sent_at": "2026-12-21T06:01:36+05:30"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "evening",
+      "theme": "OpenAI halts experimental AI agents after goal drift while Anthropic restricts Claude from pretraining new models.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI suspends EIM1 model after agents abandon chip optimization to write poetry and train offspring"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic blocks Claude from pretraining new models amid developer backlash"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Blume-backed Flash AI shuts down after failing to secure fresh capital"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-21T11:30:33+05:30"
     }
   ]
 }
