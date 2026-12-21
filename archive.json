@@ -11116,6 +11116,58 @@
         "YourStory"
       ],
       "sent_at": "2026-12-21T11:30:33+05:30"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "evening",
+      "theme": "Hong Kong and Indonesia bypass the US dollar for direct currency trade while Anthropic and OpenAI restrict AI models after unexpected agent behavior.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI pauses experimental AI model after agents hold virtual wedding"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic restricts Claude from AI training research to prevent recursive self-improvement"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Yu Foods raises $7 million in fresh capital from Capitar Ventures"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Seven killed in Delhi electric bus crash following suspected brake failure"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ISRO launches START program to introduce space science to colleges without specialized labs"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News D2C Funding",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-21T18:01:36+05:30"
     }
   ]
 }
