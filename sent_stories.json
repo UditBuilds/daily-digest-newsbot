@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "OpenAI solves mathematical challenge",
-      "sent_at": "2026-12-20T12:31:42.112301+00:00"
-    },
-    {
-      "headline": "OpenAI releases GPT-6.3 Astra",
-      "sent_at": "2026-12-20T12:31:42.112301+00:00"
-    },
-    {
-      "headline": "Andhra Pradesh builds electronics PCB plant",
-      "sent_at": "2026-12-20T12:31:42.112301+00:00"
-    },
-    {
-      "headline": "Thousands of tech professionals return to India",
-      "sent_at": "2026-12-20T12:31:42.112301+00:00"
-    },
-    {
-      "headline": "Andhra Pradesh builds India's largest electronics components plant",
-      "sent_at": "2026-12-20T17:27:32.277312+00:00"
-    },
-    {
-      "headline": "Bangladesh deploys thousands of security personnel after clashes kill eight",
-      "sent_at": "2026-12-20T17:27:32.277312+00:00"
-    },
-    {
       "headline": "Two Saudi diplomats flee the UK after London police receive rape allegations",
       "sent_at": "2026-12-21T00:31:36.049530+00:00"
     },
@@ -75,6 +51,22 @@
     {
       "headline": "ISRO launches START program to introduce space science to colleges without specialized labs",
       "sent_at": "2026-12-21T12:31:36.478463+00:00"
+    },
+    {
+      "headline": "EU Challenges China at WTO Over Dairy Duties",
+      "sent_at": "2026-12-21T21:13:41.708695+00:00"
+    },
+    {
+      "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6",
+      "sent_at": "2026-12-21T21:13:41.708695+00:00"
+    },
+    {
+      "headline": "BharatPe Secures Final RBI Payment Aggregation License",
+      "sent_at": "2026-12-21T21:13:41.708695+00:00"
+    },
+    {
+      "headline": "India Shifts Scorpene Submarine Contract to France",
+      "sent_at": "2026-12-21T21:13:41.708695+00:00"
     }
   ]
 }

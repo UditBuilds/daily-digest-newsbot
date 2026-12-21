@@ -11168,6 +11168,52 @@
         "YourStory"
       ],
       "sent_at": "2026-12-21T18:01:36+05:30"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "evening",
+      "theme": "Anthropic and OpenAI drop aggressive frontier model upgrades while trade wars escalate between the EU and China.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "EU Challenges China at WTO Over Dairy Duties"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "BharatPe Secures Final RBI Payment Aggregation License"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India Shifts Scorpene Submarine Contract to France"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Indian Express India",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-22T02:43:41+05:30"
     }
   ]
 }
