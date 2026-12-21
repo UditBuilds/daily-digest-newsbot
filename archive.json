@@ -1,199 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-21",
-      "slot": "morning",
-      "theme": "US domestic issues dominate headlines while Anthropic measures AI development pace.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Philippines' economic growth lags despite upgraded status"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Vocci's ring introduces new form factor for meeting notes"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic publishes measurements for understanding AI development pace"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "West Bengal SIR tribunals face 12-year backlog for appeals"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories"
-      ],
-      "sent_at": "2026-09-21T06:01:17+05:30"
-    },
-    {
-      "date": "2026-09-21",
-      "slot": "morning",
-      "theme": "China advances submarine solar power and chip technology while Pakistan conducts airstrikes in Afghanistan, raising regional tensions.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China tests first practical submarine solar power plant at 10-meter depth"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Pakistan airstrike kills 3 in Afghanistan, Taliban warns of ‘crushing response’"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "World model companies are keeping a lot of secrets"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic publishes measurements for understanding the pace of AI development inside frontier labs"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Ottonomy is building robots for real-world logistics"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "NASA’s new Roman Space Telescope sees starlight for the first time"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News D2C Funding",
-        "Google News Geopolitics",
-        "Google News India Startups",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-21T10:44:44+05:30"
-    },
-    {
-      "date": "2026-09-21",
-      "slot": "evening",
-      "theme": "US and China discuss AI safety while Indian D2C brands face financial scrutiny.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Massive explosions at Syrian army weapons depot near Aleppo"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "U.S. and China Discuss System to Warn of A.I. National Security Issues"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Amazon blocks Meta’s Muse AI agent from shopping on its platform"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Weighs New Model as GPT-6 Astra Hits 13% [2026]"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Sugar Cosmetics: Just A Company's Trouble Or A Warning Sign For Future Of Indian D2C Beauty Brands?"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Over $3bn and counting: What's fuelling India's export surge to China"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News D2C Funding",
-        "Google News Geopolitics",
-        "Google News India Startups",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-21T18:01:21+05:30"
-    },
-    {
-      "date": "2026-09-21",
-      "slot": "evening",
-      "theme": "US media outlets sue the White House over a media ban, while Anthropic and OpenAI advance their AI models.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "CNN, MSNBC, and Politico sue Trump over White House media ban"
-        },
-        {
-          "category": "GEOPOLITICS",
-          "headline": "President Xi Jinping calls on China, US youth to advance bilateral cooperation"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Google’s $899 Googlebook is a bet that you’ll buy a new laptop for Gemini"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic tests Fable 5.2 and Opus 5.5 ahead of release"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "ADIA Sells Lenskart Shares Worth ₹2,390.6 Cr"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Pak in crisis: PTI to hold Sept 27 stir 'at all costs' for release of Imran Khan"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Scientists track 27 years of a supermassive black hole blasting plasma at our planet"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Google News xAI Grok",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-21T23:46:06+05:30"
-    },
-    {
       "date": "2026-09-22",
       "slot": "morning",
       "theme": "The UK brings its first Rwanda genocide charges, while xAI and OpenAI release new AI models.",
@@ -11233,6 +11040,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-20T22:57:32+05:30"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "morning",
+      "theme": "Anthropic locks down Claude training rights while governments tighten export controls on advanced AI hardware.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Two Saudi diplomats flee the UK after London police receive rape allegations"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "US Senate passes new chip export controls targeting advanced semiconductor supply chains"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic blocks Claude from being used to pretrain rival AI models, sparking developer backlash"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Lockheed Martin offers India domestic C-130J production line and full technology transfer"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India National",
+        "Google News Mistral",
+        "Google News OpenAI",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-21T06:01:36+05:30"
     }
   ]
 }
