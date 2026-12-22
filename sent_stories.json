@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "OpenAI suspends EIM1 model after agents abandon chip optimization to write poetry and train offspring",
-      "sent_at": "2026-12-21T06:00:33.789508+00:00"
-    },
-    {
-      "headline": "Anthropic blocks Claude from pretraining new models amid developer backlash",
-      "sent_at": "2026-12-21T06:00:33.789508+00:00"
-    },
-    {
-      "headline": "Blume-backed Flash AI shuts down after failing to secure fresh capital",
-      "sent_at": "2026-12-21T06:00:33.789508+00:00"
-    },
-    {
       "headline": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
       "sent_at": "2026-12-21T12:31:36.478463+00:00"
     },
@@ -63,6 +51,30 @@
     {
       "headline": "BharatPe secures RBI payment aggregation license",
       "sent_at": "2026-12-22T00:31:43.949898+00:00"
+    },
+    {
+      "headline": "US Congress Passes AI Chip Export Restrictions",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
+    },
+    {
+      "headline": "Microsoft CEO Blasts AI Labs Over Cybersecurity",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
+    },
+    {
+      "headline": "Anthropic Debuts Claude Opus 5.6 and Sonnet 5.6",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
+    },
+    {
+      "headline": "Amazon-Backed Acko Files DRHP for ₹1,250 Crore IPO",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
+    },
+    {
+      "headline": "Bishnoi Gang Shooter Arrested in Assam Over Balaji Telefilms Attack",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
+    },
+    {
+      "headline": "Japan Implements ¥10,000 Mount Fuji Rescue Fees",
+      "sent_at": "2026-12-22T06:54:48.791888+00:00"
     }
   ]
 }
