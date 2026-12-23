@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "EU Challenges China at WTO Over Dairy Duties",
-      "sent_at": "2026-12-21T21:13:41.708695+00:00"
-    },
-    {
-      "headline": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6",
-      "sent_at": "2026-12-21T21:13:41.708695+00:00"
-    },
-    {
-      "headline": "BharatPe Secures Final RBI Payment Aggregation License",
-      "sent_at": "2026-12-21T21:13:41.708695+00:00"
-    },
-    {
-      "headline": "India Shifts Scorpene Submarine Contract to France",
-      "sent_at": "2026-12-21T21:13:41.708695+00:00"
-    },
-    {
-      "headline": "US Congress passes AI chip export restrictions",
-      "sent_at": "2026-12-22T00:31:43.949898+00:00"
-    },
-    {
-      "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
-      "sent_at": "2026-12-22T00:31:43.949898+00:00"
-    },
-    {
-      "headline": "BharatPe secures RBI payment aggregation license",
-      "sent_at": "2026-12-22T00:31:43.949898+00:00"
-    },
-    {
       "headline": "US Congress Passes AI Chip Export Restrictions",
       "sent_at": "2026-12-22T06:54:48.791888+00:00"
     },
@@ -75,6 +47,26 @@
     {
       "headline": "NASA addresses ISS cooling pump failure",
       "sent_at": "2026-12-22T12:31:47.884082+00:00"
+    },
+    {
+      "headline": "US Congress Bans Prediction Market Bets on War and Mortality",
+      "sent_at": "2026-12-23T00:31:46.947141+00:00"
+    },
+    {
+      "headline": "Indian Nonprofit Petitions CCI to Block Meta's Muse on WhatsApp",
+      "sent_at": "2026-12-23T00:31:46.947141+00:00"
+    },
+    {
+      "headline": "OpenAI Launches ChatGPT for Financial Services Powered by GPT-6.3 Astra",
+      "sent_at": "2026-12-23T00:31:46.947141+00:00"
+    },
+    {
+      "headline": "SEBI Lowers Minimum SME IPO Application Size to ₹1 Lakh",
+      "sent_at": "2026-12-23T00:31:46.947141+00:00"
+    },
+    {
+      "headline": "NASA's Hubble Space Telescope Drops 28 Miles Toward Earth",
+      "sent_at": "2026-12-23T00:31:46.947141+00:00"
     }
   ]
 }
