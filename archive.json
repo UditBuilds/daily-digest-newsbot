@@ -11060,6 +11060,58 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-23T06:01:46+05:30"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "evening",
+      "theme": "Donald Trump defuses Middle East tensions while AI labs push aggressive updates in finance and quantum security.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Trump Pushes Back Offensive After Talks with Israeli PM Eisenkot"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Grammarly Settles Author Lawsuit Over Expert Review AI Feature"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Launches Claude 5.6 Models With Revised Safety Constitution"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Ice Cream Brand HOCCO Secures ₹460 Crore From Sofina"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India Secures Record 25th T20I Victory Against Sri Lanka"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "International Space Station Crew Plans Spacewalk to Replace Failed Cooling Pump"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "OpenAI Blog",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-23T11:52:44+05:30"
     }
   ]
 }
