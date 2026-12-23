@@ -11112,6 +11112,56 @@
         "YourStory"
       ],
       "sent_at": "2026-12-23T11:52:44+05:30"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "evening",
+      "theme": "Russia strikes Ukraine ahead of a ceasefire while Anthropic launches advanced Claude models and Indian startup Bounce secures fresh funding.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Russian attacks kill at least 19 in Ukraine prior to Christmas ceasefire"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Cloudflare reports surge in cyberattack responses driven by AI hacking"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Bounce raises $27 million led by Sofina and Eicher Motors"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "IBM cuts H-1B visa and green card sponsorship for consulting roles"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "International Space Station operates on single cooling loop after pump failure"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-24T00:43:32+05:30"
     }
   ]
 }
