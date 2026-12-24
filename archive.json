@@ -11062,6 +11062,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-24T06:01:45+05:30"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "evening",
+      "theme": "Geopolitical trade truces and domestic tech crackdowns set the stage for market shifts across Asia and the US.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US and China Agree to Six-Month Trade Truce Extension"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Sam Altman Calls for Federal AI Safety Agency"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Fintech Shares Fall Following UPI MDR Delay"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Voyager 1 Resumes Deep Space Science Data Transmissions"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-24T12:02:16+05:30"
     }
   ]
 }
