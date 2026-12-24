@@ -11102,6 +11102,55 @@
         "YourStory"
       ],
       "sent_at": "2026-12-24T12:02:16+05:30"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "evening",
+      "theme": "Geopolitical tensions escalate in Asia while enterprise AI models break benchmarks and domestic tech funding hits India.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Suicide Bombing Kills 27 at Pakistan Funeral"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "OpenAI Resumes EIM-1 Model Testing"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Claude Opus 5.6 Tops DualEntry Accounting Benchmark"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Sarvam FY26 Net Loss Widens to ₹366 Crore"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "USCIS Publishes January 2027 Visa Filing Charts"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "ISRO Opens Registration for START 2027 Space Science Training"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-24T18:01:44+05:30"
     }
   ]
 }
