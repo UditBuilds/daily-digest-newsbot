@@ -11115,6 +11115,41 @@
         "YourStory"
       ],
       "sent_at": "2026-12-25T12:12:13+05:30"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "evening",
+      "theme": "US-China AI supplier exits and xAI's Grok 4.8 release shape global technology dynamics.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US AI data suppliers exit China under political pressure"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "xAI unveils Grok 4.8 featuring a 1.8 trillion-parameter model"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Zomato parent Eternal hit with ₹99 Cr GST demand"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News Meta AI",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-25T18:01:35+05:30"
     }
   ]
 }
