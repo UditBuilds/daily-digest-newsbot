@@ -11150,6 +11150,46 @@
         "YourStory"
       ],
       "sent_at": "2026-12-25T18:01:35+05:30"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "theme": "AI security vulnerabilities and corporate expansions dominate headlines across Asia and tech sectors.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "South Korea flags customs data breach exposing 860,000 travellers"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "PhonePe posts first net profit of Rs 201.2 crore in H1 FY27"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Bharat Forge-led consortium secures Rs 15,000 crore AMCA defence project"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA engineers revive Voyager 1 using 45-year-old troubleshooting logs"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-26T00:24:46+05:30"
     }
   ]
 }

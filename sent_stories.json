@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Suicide Bombing Kills 27 at Pakistan Funeral",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
-      "headline": "OpenAI Resumes EIM-1 Model Testing",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
-      "headline": "Anthropic Claude Opus 5.6 Tops DualEntry Accounting Benchmark",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
-      "headline": "Sarvam FY26 Net Loss Widens to ₹366 Crore",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
-      "headline": "USCIS Publishes January 2027 Visa Filing Charts",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
-      "headline": "ISRO Opens Registration for START 2027 Space Science Training",
-      "sent_at": "2026-12-24T12:31:44.380464+00:00"
-    },
-    {
       "headline": "Dutch court bans Meta smart glasses sales over privacy violations",
       "sent_at": "2026-12-24T19:04:50.543370+00:00"
     },
@@ -103,6 +79,22 @@
     {
       "headline": "Zomato parent Eternal hit with ₹99 Cr GST demand",
       "sent_at": "2026-12-25T12:31:35.088789+00:00"
+    },
+    {
+      "headline": "South Korea flags customs data breach exposing 860,000 travellers",
+      "sent_at": "2026-12-25T18:54:46.201813+00:00"
+    },
+    {
+      "headline": "PhonePe posts first net profit of Rs 201.2 crore in H1 FY27",
+      "sent_at": "2026-12-25T18:54:46.201813+00:00"
+    },
+    {
+      "headline": "Bharat Forge-led consortium secures Rs 15,000 crore AMCA defence project",
+      "sent_at": "2026-12-25T18:54:46.201813+00:00"
+    },
+    {
+      "headline": "NASA engineers revive Voyager 1 using 45-year-old troubleshooting logs",
+      "sent_at": "2026-12-25T18:54:46.201813+00:00"
     }
   ]
 }
