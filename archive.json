@@ -11066,6 +11066,55 @@
         "YourStory"
       ],
       "sent_at": "2026-12-25T06:01:39+05:30"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "evening",
+      "theme": "Singapore cracks down on Jensen Huang-linked Megaspeed while global AI labs race toward commercial releases.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Singapore Files Criminal Charges Against Megaspeed Amid Cloud Controversy"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Ilya Sutskever’s Safe Superintelligence Prepares First Commercial Launch"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Elon Musk Schedules Grok 4.8 Beta Release With 1.8 Trillion Parameter Model"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "TrainRadar Launches Live Tracking Across 12,411 Indian Railway Services"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "CBI Extradites Key Mahadev App Betting Accused Anil Agrawal From Dubai"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA’s Historic 1980s Space IMAX Camera Transitioned to Museum Collection"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-25T12:12:13+05:30"
     }
   ]
 }

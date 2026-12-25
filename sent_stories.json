@@ -1,46 +1,6 @@
 {
   "sent": [
     {
-      "headline": "SpaceX imposes Starlink speed limits in Ukraine over unauthorized drone use",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "Cloudflare reports 3,000% surge in cyberattack response calls",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "Bounce raises $27 million led by Sofina with Eicher Motors participation",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "Canada places 11,000 Indian nationals on departure exit list",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "Voyager 1 resumes transmitting science data from interstellar space",
-      "sent_at": "2026-12-24T00:31:45.915043+00:00"
-    },
-    {
-      "headline": "US and China Agree to Six-Month Trade Truce Extension",
-      "sent_at": "2026-12-24T06:32:16.016906+00:00"
-    },
-    {
-      "headline": "Sam Altman Calls for Federal AI Safety Agency",
-      "sent_at": "2026-12-24T06:32:16.016906+00:00"
-    },
-    {
-      "headline": "Fintech Shares Fall Following UPI MDR Delay",
-      "sent_at": "2026-12-24T06:32:16.016906+00:00"
-    },
-    {
-      "headline": "Voyager 1 Resumes Deep Space Science Data Transmissions",
-      "sent_at": "2026-12-24T06:32:16.016906+00:00"
-    },
-    {
       "headline": "Suicide Bombing Kills 27 at Pakistan Funeral",
       "sent_at": "2026-12-24T12:31:44.380464+00:00"
     },
@@ -107,6 +67,30 @@
     {
       "headline": "Indian Government Moots Mandatory Age Checks and Algorithm Curbs",
       "sent_at": "2026-12-25T00:31:39.845268+00:00"
+    },
+    {
+      "headline": "Singapore Files Criminal Charges Against Megaspeed Amid Cloud Controversy",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
+    },
+    {
+      "headline": "Ilya Sutskever’s Safe Superintelligence Prepares First Commercial Launch",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
+    },
+    {
+      "headline": "Elon Musk Schedules Grok 4.8 Beta Release With 1.8 Trillion Parameter Model",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
+    },
+    {
+      "headline": "TrainRadar Launches Live Tracking Across 12,411 Indian Railway Services",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
+    },
+    {
+      "headline": "CBI Extradites Key Mahadev App Betting Accused Anil Agrawal From Dubai",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
+    },
+    {
+      "headline": "NASA’s Historic 1980s Space IMAX Camera Transitioned to Museum Collection",
+      "sent_at": "2026-12-25T06:42:13.539138+00:00"
     }
   ]
 }
