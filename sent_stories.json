@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Russian attacks kill at least 19 in Ukraine prior to Christmas ceasefire",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
-      "headline": "Cloudflare reports surge in cyberattack responses driven by AI hacking",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
-      "headline": "Bounce raises $27 million led by Sofina and Eicher Motors",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
-      "headline": "IBM cuts H-1B visa and green card sponsorship for consulting roles",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
-      "headline": "International Space Station operates on single cooling loop after pump failure",
-      "sent_at": "2026-12-23T19:13:32.663347+00:00"
-    },
-    {
       "headline": "SpaceX imposes Starlink speed limits in Ukraine over unauthorized drone use",
       "sent_at": "2026-12-24T00:31:45.915043+00:00"
     },
@@ -111,6 +87,26 @@
     {
       "headline": "ESA confirms BepiColombo spacecraft arrival at Mercury",
       "sent_at": "2026-12-24T19:04:50.543370+00:00"
+    },
+    {
+      "headline": "US Military to Assist Domestic Deportation Operations",
+      "sent_at": "2026-12-25T00:31:39.845268+00:00"
+    },
+    {
+      "headline": "MeitY Proposes Liability Rules for AI Payments and Data Sharing",
+      "sent_at": "2026-12-25T00:31:39.845268+00:00"
+    },
+    {
+      "headline": "Anthropic Releases Claude Opus 5.6 With Benchmark Wins",
+      "sent_at": "2026-12-25T00:31:39.845268+00:00"
+    },
+    {
+      "headline": "Zouk Secures ₹135 Cr Series C to Expand Offline Stores",
+      "sent_at": "2026-12-25T00:31:39.845268+00:00"
+    },
+    {
+      "headline": "Indian Government Moots Mandatory Age Checks and Algorithm Curbs",
+      "sent_at": "2026-12-25T00:31:39.845268+00:00"
     }
   ]
 }

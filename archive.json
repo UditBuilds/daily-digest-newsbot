@@ -1,187 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-25",
-      "slot": "morning",
-      "theme": "Costa Rica dismisses its foreign minister over an unauthorized Trump meeting, while OpenAI and Google race to release new AI models.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Costa Rica fires foreign minister for unauthorized Trump meeting"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Google Photos launches 'Clueless'-inspired virtual closet on Android and iOS"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI to unveil GPT-6 Cyber model and deployment product"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Amazon India plans $3 billion investment in quick commerce by 2030"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Centre requests 2-year window for OBC creamy layer verdict implementation"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News D2C Funding",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News India Startups",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-25T06:01:12+05:30"
-    },
-    {
-      "date": "2026-09-25",
-      "slot": "morning",
-      "theme": "Saudi Arabia, Turkey, and Pakistan deepen defense ties amid Yemen conflict, while OpenAI prepares to launch a new cybersecurity AI model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Saudi, Turkish, Pakistani chiefs plan urgent talks amid Yemen fighting"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Gemini 3.8 Live with Live Avatar gives Google’s AI a face"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI to unveil GPT-6 Cyber model, plus a first-of-its-kind product to help deploy it"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Amazon India To Invest $3 Bn In Quick Commerce Arm By 2030: Report"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Wangchuk fears 'encounter' after accusing govt of Ladakh atrocities"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News D2C Funding",
-        "Google News Geopolitics",
-        "Google News India Startups",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-25T10:40:33+05:30"
-    },
-    {
-      "date": "2026-09-25",
-      "slot": "evening",
-      "theme": "China and the US vie for AI talent and cooperation while OpenAI prepares to launch a new cybersecurity model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China Overtakes US as Top Workplace for Elite AI Researchers"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Lightspeed Targets $250M for New India Fund, Focusing on Early-Stage AI"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI to Launch Cybersecurity-Focused GPT-6 Cyber Model Within Days"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Dextr AI Raises $6.7 Mn to Build AI Agents for Hospitality Industry"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Delhi HC Orders Removal of PM Deepfake Content, Police Protection for Woman"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-25T18:01:23+05:30"
-    },
-    {
-      "date": "2026-09-25",
-      "slot": "evening",
-      "theme": "US President Trump raises concerns over the weak yen with Japan, while OpenAI prepares to launch a new cybersecurity AI model.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Japan says Trump voiced concern over weak yen in summit with PM Takaichi"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Anthropic’s founders seek voting control ahead of IPO"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI is set to preview GPT-6 Cyber after AI agent bypassed Australia health portal restrictions"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Rivet Bags $10.5 Mn From Peak XV, Others To Scale Dating Platform In US"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "NDA unease over EC-SIR row? 3 BJP allies seek answers as oppn turns up heat"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-25T22:55:19+05:30"
-    },
-    {
       "date": "2026-09-26",
       "slot": "morning",
       "theme": "Iran offers a plan to reopen the Strait of Hormuz, while Anthropic commits $11.6 billion to Akamai for cloud infrastructure.",
@@ -11202,6 +11021,51 @@
         "YourStory"
       ],
       "sent_at": "2026-12-25T00:34:50+05:30"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "morning",
+      "theme": "Anthropic launches new Claude versions as Indian startups secure capital and regulatory bodies tighten AI oversight.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Military to Assist Domestic Deportation Operations"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "MeitY Proposes Liability Rules for AI Payments and Data Sharing"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Releases Claude Opus 5.6 With Benchmark Wins"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Zouk Secures ₹135 Cr Series C to Expand Offline Stores"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Indian Government Moots Mandatory Age Checks and Algorithm Curbs"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Mistral",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-25T06:01:39+05:30"
     }
   ]
 }
