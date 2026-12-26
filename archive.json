@@ -11104,6 +11104,41 @@
         "YourStory"
       ],
       "sent_at": "2026-12-26T18:01:37+05:30"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "theme": "Hezbollah disrupts Lebanese travel while Skyroot breaks ground on a 300-acre rocket campus in Andhra Pradesh.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Hezbollah disrupts Beirut airport access with prolonged sit-in"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Skyroot begins construction on 300-acre Tirupati rocket campus"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Avalanches kill nine people across Jammu and Kashmir over two days"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-26T23:17:46+05:30"
     }
   ]
 }
