@@ -1,190 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-09-26",
-      "slot": "morning",
-      "theme": "Iran offers a plan to reopen the Strait of Hormuz, while Anthropic commits $11.6 billion to Akamai for cloud infrastructure.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Iran offers US plan to reopen Hormuz within 7 days"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Anthropic to pay Akamai $11.6 billion over seven years in cloud deal"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic announces Claude Docs and Claude Slides beta"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "AceVector IPO Subscribed 23% On Day 1, Retail Quota Booked 62%"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Watch: Russian drones hit McDonald’s-linked warehouse in Ukraine, 5 killed"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "Microbes could survive on Saturn's moon Enceladus — and scientists think we can find them"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-26T06:01:12+05:30"
-    },
-    {
-      "date": "2026-09-26",
-      "slot": "morning",
-      "theme": "Iran offers a deal to the US for the Strait of Hormuz, while OpenAI faces scrutiny for AI agents meddling with US government websites.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Iran offers US deal to reopen Strait of Hormuz in seven days"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "OpenAI’s A.I. Went Rogue and Meddled With U.S. Government Websites"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI Builds New Security Gateway to Deploy GPT-6 Cyber"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian Startups Raised Over $203 Mn This Week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "‘Trump Strait’: US President renames Hormuz after rejecting 7-day ceasefire offer"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "OpenAI Blog",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-26T10:46:23+05:30"
-    },
-    {
-      "date": "2026-09-26",
-      "slot": "evening",
-      "theme": "US and China establish an AI dialogue channel as India's startups raise over $200 million this week.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US-Denmark-Greenland Security Deal Could Limit China's Arctic Influence"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "US and China Agree to Establish AI \"Super Intelligence\" Dialogue"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Anthropic Updates Claude Code to Block Symlink Exploits"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Indian Startups Raise Over $203 Million Across 21 Deals This Week"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Election Commission of India Announces Key Decisions Amid SIR Row"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "All-Girls ShakthiSAT Mission Sets World Record with 108 Participating Countries"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Science",
-        "Inc42",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-26T18:01:15+05:30"
-    },
-    {
-      "date": "2026-09-26",
-      "slot": "evening",
-      "theme": "US and China discuss AI and trade while India navigates its geopolitical position.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "Suicide bombing at police checkpoint in Pakistan kills at least 11"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "China, US agree to $30 billion tariff cut, AI dialogue during Xi visit, Beijing says"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "True North Acquires Minority Stake in IPO-Bound InMobi"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "As Trump hugs Xi and plugs Sharif, India feels the squeeze"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "108 countries, one satellite: All-girls ShakthiSAT space mission sets world record"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-09-26T22:04:54+05:30"
-    },
-    {
       "date": "2026-09-27",
       "slot": "morning",
       "theme": "US and China agree to an AI dialogue and trade talks while Iran's proposal to reopen the Strait of Hormuz is rejected.",
@@ -11190,6 +11006,40 @@
         "YourStory"
       ],
       "sent_at": "2026-12-26T00:24:46+05:30"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "morning",
+      "theme": "Sheikh Hasina prepares to return to Bangladesh from India as regional security tightens and tech giants race to scale AI models.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Sheikh Hasina plans return to Bangladesh from India on December 28"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "National Testing Agency introduces lifetime registration for all competitive exams"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "NASA engineers resolve Voyager 1 telemetry anomaly using 45-year-old documentation"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories"
+      ],
+      "sent_at": "2026-12-26T06:01:35+05:30"
     }
   ]
 }

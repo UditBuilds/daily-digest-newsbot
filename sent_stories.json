@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Dutch court bans Meta smart glasses sales over privacy violations",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
-      "headline": "Meta internal files reveal publisher traffic risks from AI answers",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
-      "headline": "Anthropic launches Claude Opus 5.6, beating Google on dual-entry accounting benchmarks",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
-      "headline": "Zouk secures ₹135 Cr in Series C funding to scale offline retail",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
-      "headline": "India crushes Sri Lanka by 30 runs to seal T20I series 2-0",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
-      "headline": "ESA confirms BepiColombo spacecraft arrival at Mercury",
-      "sent_at": "2026-12-24T19:04:50.543370+00:00"
-    },
-    {
       "headline": "US Military to Assist Domestic Deportation Operations",
       "sent_at": "2026-12-25T00:31:39.845268+00:00"
     },
@@ -95,6 +71,18 @@
     {
       "headline": "NASA engineers revive Voyager 1 using 45-year-old troubleshooting logs",
       "sent_at": "2026-12-25T18:54:46.201813+00:00"
+    },
+    {
+      "headline": "Sheikh Hasina plans return to Bangladesh from India on December 28",
+      "sent_at": "2026-12-26T00:31:35.634857+00:00"
+    },
+    {
+      "headline": "National Testing Agency introduces lifetime registration for all competitive exams",
+      "sent_at": "2026-12-26T00:31:35.634857+00:00"
+    },
+    {
+      "headline": "NASA engineers resolve Voyager 1 telemetry anomaly using 45-year-old documentation",
+      "sent_at": "2026-12-26T00:31:35.634857+00:00"
     }
   ]
 }
