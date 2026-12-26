@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Military to Assist Domestic Deportation Operations",
-      "sent_at": "2026-12-25T00:31:39.845268+00:00"
-    },
-    {
-      "headline": "MeitY Proposes Liability Rules for AI Payments and Data Sharing",
-      "sent_at": "2026-12-25T00:31:39.845268+00:00"
-    },
-    {
-      "headline": "Anthropic Releases Claude Opus 5.6 With Benchmark Wins",
-      "sent_at": "2026-12-25T00:31:39.845268+00:00"
-    },
-    {
-      "headline": "Zouk Secures ₹135 Cr Series C to Expand Offline Stores",
-      "sent_at": "2026-12-25T00:31:39.845268+00:00"
-    },
-    {
-      "headline": "Indian Government Moots Mandatory Age Checks and Algorithm Curbs",
-      "sent_at": "2026-12-25T00:31:39.845268+00:00"
-    },
-    {
       "headline": "Singapore Files Criminal Charges Against Megaspeed Amid Cloud Controversy",
       "sent_at": "2026-12-25T06:42:13.539138+00:00"
     },
@@ -83,6 +63,14 @@
     {
       "headline": "NASA engineers resolve Voyager 1 telemetry anomaly using 45-year-old documentation",
       "sent_at": "2026-12-26T00:31:35.634857+00:00"
+    },
+    {
+      "headline": "Ukraine's Kyiv Hit by Ballistic Missiles After Christmas Truce Ends",
+      "sent_at": "2026-12-26T06:24:44.768342+00:00"
+    },
+    {
+      "headline": "Indian Startups Secure $184.7 Million in Fourth Week of December Funding",
+      "sent_at": "2026-12-26T06:24:44.768342+00:00"
     }
   ]
 }

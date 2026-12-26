@@ -11040,6 +11040,36 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-26T06:01:35+05:30"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "theme": "Russia escalates strikes on Kyiv while Donald Trump pushes chip legislation drawing countermeasures from China.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Ukraine's Kyiv Hit by Ballistic Missiles After Christmas Truce Ends"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Indian Startups Secure $184.7 Million in Fourth Week of December Funding"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-26T11:54:44+05:30"
     }
   ]
 }
