@@ -11070,6 +11070,40 @@
         "YourStory"
       ],
       "sent_at": "2026-12-26T11:54:44+05:30"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "evening",
+      "theme": "US chip export restrictions and Middle East AI infrastructure threats escalate geopolitical tensions while Indian fintechs consolidate operations.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US warship sighted near Cuba as military tensions rise"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Iran warns United States against attacks on Middle East AI infrastructure"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "CRED secures RBI approval to acquire remaining stake in Newtap Finance"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-26T18:01:37+05:30"
     }
   ]
 }
