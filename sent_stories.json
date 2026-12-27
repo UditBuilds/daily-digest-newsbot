@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "headline": "South Korea flags customs data breach exposing 860,000 travellers",
-      "sent_at": "2026-12-25T18:54:46.201813+00:00"
-    },
-    {
-      "headline": "PhonePe posts first net profit of Rs 201.2 crore in H1 FY27",
-      "sent_at": "2026-12-25T18:54:46.201813+00:00"
-    },
-    {
-      "headline": "Bharat Forge-led consortium secures Rs 15,000 crore AMCA defence project",
-      "sent_at": "2026-12-25T18:54:46.201813+00:00"
-    },
-    {
-      "headline": "NASA engineers revive Voyager 1 using 45-year-old troubleshooting logs",
-      "sent_at": "2026-12-25T18:54:46.201813+00:00"
-    },
-    {
-      "headline": "Sheikh Hasina plans return to Bangladesh from India on December 28",
-      "sent_at": "2026-12-26T00:31:35.634857+00:00"
-    },
-    {
-      "headline": "National Testing Agency introduces lifetime registration for all competitive exams",
-      "sent_at": "2026-12-26T00:31:35.634857+00:00"
-    },
-    {
-      "headline": "NASA engineers resolve Voyager 1 telemetry anomaly using 45-year-old documentation",
-      "sent_at": "2026-12-26T00:31:35.634857+00:00"
-    },
-    {
       "headline": "Ukraine's Kyiv Hit by Ballistic Missiles After Christmas Truce Ends",
       "sent_at": "2026-12-26T06:24:44.768342+00:00"
     },
@@ -59,6 +31,22 @@
     {
       "headline": "Avalanches kill nine people across Jammu and Kashmir over two days",
       "sent_at": "2026-12-26T17:47:46.607138+00:00"
+    },
+    {
+      "headline": "Israel kills Hezbollah chief of staff in Lebanon air strike",
+      "sent_at": "2026-12-27T00:31:45.328841+00:00"
+    },
+    {
+      "headline": "What's next:",
+      "sent_at": "2026-12-27T00:31:45.328841+00:00"
+    },
+    {
+      "headline": "North Korean hackers leverage AI and social engineering for crypto attacks",
+      "sent_at": "2026-12-27T00:31:45.328841+00:00"
+    },
+    {
+      "headline": "What's next:",
+      "sent_at": "2026-12-27T00:31:45.328841+00:00"
     }
   ]
 }
