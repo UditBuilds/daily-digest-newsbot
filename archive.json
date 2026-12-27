@@ -11091,6 +11091,33 @@
         "YourStory"
       ],
       "sent_at": "2026-12-27T18:01:39+05:30"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "evening",
+      "theme": "Cross-border cyber incursions, regional conflict escalations, and diplomatic extradition tensions dominate global headlines.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Russian attacks kill 12 civilians across Ukraine while drone incursions rattle European neighbors"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Bangladesh submits fresh extradition request to India for former Prime Minister Sheikh Hasina"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Inc42",
+        "Indian Express India",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-27T23:44:36+05:30"
     }
   ]
 }

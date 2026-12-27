@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Hezbollah disrupts Beirut airport access with prolonged sit-in",
-      "sent_at": "2026-12-26T17:47:46.607138+00:00"
-    },
-    {
-      "headline": "Skyroot begins construction on 300-acre Tirupati rocket campus",
-      "sent_at": "2026-12-26T17:47:46.607138+00:00"
-    },
-    {
-      "headline": "Avalanches kill nine people across Jammu and Kashmir over two days",
-      "sent_at": "2026-12-26T17:47:46.607138+00:00"
-    },
-    {
       "headline": "Israel kills Hezbollah chief of staff in Lebanon air strike",
       "sent_at": "2026-12-27T00:31:45.328841+00:00"
     },
@@ -43,6 +31,14 @@
     {
       "headline": "Jio Payments Bank hit by alleged ₹3.6 Cr cyber fraud",
       "sent_at": "2026-12-27T12:31:39.264590+00:00"
+    },
+    {
+      "headline": "Russian attacks kill 12 civilians across Ukraine while drone incursions rattle European neighbors",
+      "sent_at": "2026-12-27T18:14:36.232413+00:00"
+    },
+    {
+      "headline": "Bangladesh submits fresh extradition request to India for former Prime Minister Sheikh Hasina",
+      "sent_at": "2026-12-27T18:14:36.232413+00:00"
     }
   ]
 }
