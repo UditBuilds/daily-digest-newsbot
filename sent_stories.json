@@ -1,26 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Ukraine's Kyiv Hit by Ballistic Missiles After Christmas Truce Ends",
-      "sent_at": "2026-12-26T06:24:44.768342+00:00"
-    },
-    {
-      "headline": "Indian Startups Secure $184.7 Million in Fourth Week of December Funding",
-      "sent_at": "2026-12-26T06:24:44.768342+00:00"
-    },
-    {
-      "headline": "US warship sighted near Cuba as military tensions rise",
-      "sent_at": "2026-12-26T12:31:37.438136+00:00"
-    },
-    {
-      "headline": "Iran warns United States against attacks on Middle East AI infrastructure",
-      "sent_at": "2026-12-26T12:31:37.438136+00:00"
-    },
-    {
-      "headline": "CRED secures RBI approval to acquire remaining stake in Newtap Finance",
-      "sent_at": "2026-12-26T12:31:37.438136+00:00"
-    },
-    {
       "headline": "Hezbollah disrupts Beirut airport access with prolonged sit-in",
       "sent_at": "2026-12-26T17:47:46.607138+00:00"
     },
@@ -55,6 +35,14 @@
     {
       "headline": "China's industrial profits rise 14.8% on AI demand",
       "sent_at": "2026-12-27T06:15:48.511829+00:00"
+    },
+    {
+      "headline": "Ant Group AI team joins global backlash to block Anthropic from using its models",
+      "sent_at": "2026-12-27T12:31:39.264590+00:00"
+    },
+    {
+      "headline": "Jio Payments Bank hit by alleged ₹3.6 Cr cyber fraud",
+      "sent_at": "2026-12-27T12:31:39.264590+00:00"
     }
   ]
 }

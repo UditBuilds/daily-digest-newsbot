@@ -11063,6 +11063,34 @@
         "YourStory"
       ],
       "sent_at": "2026-12-27T11:45:48+05:30"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "evening",
+      "theme": "China tests low-cost smart artillery conversion tech while Ant Group joins a global backlash to block Anthropic from using its models.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "Ant Group AI team joins global backlash to block Anthropic from using its models"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Jio Payments Bank hit by alleged ₹3.6 Cr cyber fraud"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-27T18:01:39+05:30"
     }
   ]
 }
