@@ -11033,6 +11033,36 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-27T06:01:45+05:30"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "evening",
+      "theme": "Israel escalates strikes near Beirut while China's industrial profits surge on AI demand and regional cyber risks mount.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Targeted Israeli strike kills Hezbollah chief of staff near Beirut"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "China's industrial profits rise 14.8% on AI demand"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-27T11:45:48+05:30"
     }
   ]
 }
