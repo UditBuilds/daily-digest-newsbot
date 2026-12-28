@@ -1,14 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Russian attacks kill 12 civilians across Ukraine while drone incursions rattle European neighbors",
-      "sent_at": "2026-12-27T18:14:36.232413+00:00"
-    },
-    {
-      "headline": "Bangladesh submits fresh extradition request to India for former Prime Minister Sheikh Hasina",
-      "sent_at": "2026-12-27T18:14:36.232413+00:00"
-    },
-    {
       "headline": "Trump allows China chip bill to become law without his signature",
       "sent_at": "2026-12-28T00:31:42.078419+00:00"
     },
@@ -51,6 +43,18 @@
     {
       "headline": "India Rejects Sheikh Hasina Extradition Request From Dhaka",
       "sent_at": "2026-12-28T12:31:43.916660+00:00"
+    },
+    {
+      "headline": "US military strikes on Cuba trigger market sell-offs and defense stock gains",
+      "sent_at": "2026-12-28T22:50:50.053994+00:00"
+    },
+    {
+      "headline": "Anthropic removes system scanner module from Claude desktop app following user surveillance backlash",
+      "sent_at": "2026-12-28T22:50:50.053994+00:00"
+    },
+    {
+      "headline": "Gurugram homecare startup KleeNest secures $2.4 million in seed funding",
+      "sent_at": "2026-12-28T22:50:50.053994+00:00"
     }
   ]
 }

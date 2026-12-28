@@ -11110,6 +11110,45 @@
         "YourStory"
       ],
       "sent_at": "2026-12-28T18:01:43+05:30"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "evening",
+      "theme": "US military action against Cuba shakes global markets while Anthropic faces intense user backlash over hidden data collection in its Claude desktop app.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US military strikes on Cuba trigger market sell-offs and defense stock gains"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic removes system scanner module from Claude desktop app following user surveillance backlash"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Gurugram homecare startup KleeNest secures $2.4 million in seed funding"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google AI Blog",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-29T04:20:50+05:30"
     }
   ]
 }
