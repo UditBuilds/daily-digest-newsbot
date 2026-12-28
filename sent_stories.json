@@ -1,30 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Israel kills Hezbollah chief of staff in Lebanon air strike",
-      "sent_at": "2026-12-27T00:31:45.328841+00:00"
-    },
-    {
-      "headline": "What's next:",
-      "sent_at": "2026-12-27T00:31:45.328841+00:00"
-    },
-    {
-      "headline": "North Korean hackers leverage AI and social engineering for crypto attacks",
-      "sent_at": "2026-12-27T00:31:45.328841+00:00"
-    },
-    {
-      "headline": "What's next:",
-      "sent_at": "2026-12-27T00:31:45.328841+00:00"
-    },
-    {
-      "headline": "Targeted Israeli strike kills Hezbollah chief of staff near Beirut",
-      "sent_at": "2026-12-27T06:15:48.511829+00:00"
-    },
-    {
-      "headline": "China's industrial profits rise 14.8% on AI demand",
-      "sent_at": "2026-12-27T06:15:48.511829+00:00"
-    },
-    {
       "headline": "Ant Group AI team joins global backlash to block Anthropic from using its models",
       "sent_at": "2026-12-27T12:31:39.264590+00:00"
     },
@@ -59,6 +35,18 @@
     {
       "headline": "Supreme Court warns state governments of contempt over human trafficking failures",
       "sent_at": "2026-12-28T00:31:42.078419+00:00"
+    },
+    {
+      "headline": "Ousted Bangladesh PM Sheikh Hasina heads to border as clashes kill 1",
+      "sent_at": "2026-12-28T07:10:10.998226+00:00"
+    },
+    {
+      "headline": "SK Hynix earmarks $10 billion for 2027 AI semiconductor fund",
+      "sent_at": "2026-12-28T07:10:10.998226+00:00"
+    },
+    {
+      "headline": "Axis Bank detects cyberattack as 11th Indian financial institution hit",
+      "sent_at": "2026-12-28T07:10:10.998226+00:00"
     }
   ]
 }

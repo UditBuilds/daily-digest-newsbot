@@ -11036,6 +11036,42 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2026-12-28T06:01:42+05:30"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "evening",
+      "theme": "Sheikh Hasina returns to the Bangladesh border amid violent clashes while SK Hynix deploys $10 billion for AI chips.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Ousted Bangladesh PM Sheikh Hasina heads to border as clashes kill 1"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "SK Hynix earmarks $10 billion for 2027 AI semiconductor fund"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Axis Bank detects cyberattack as 11th Indian financial institution hit"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-28T12:40:11+05:30"
     }
   ]
 }
