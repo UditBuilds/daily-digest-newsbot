@@ -11072,6 +11072,44 @@
         "YourStory"
       ],
       "sent_at": "2026-12-28T12:40:11+05:30"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "evening",
+      "theme": "US military strikes on Cuba trigger global condemnation while defense tech funding surges in India.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Strikes Cuban Naval Base Spark Global Condemnation"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "UNMANND Secures $5 Million for Defense Tech Expansion"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India Rejects Sheikh Hasina Extradition Request From Dhaka"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News D2C Funding",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-28T18:01:43+05:30"
     }
   ]
 }

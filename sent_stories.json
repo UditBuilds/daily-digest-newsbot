@@ -1,14 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Ant Group AI team joins global backlash to block Anthropic from using its models",
-      "sent_at": "2026-12-27T12:31:39.264590+00:00"
-    },
-    {
-      "headline": "Jio Payments Bank hit by alleged ₹3.6 Cr cyber fraud",
-      "sent_at": "2026-12-27T12:31:39.264590+00:00"
-    },
-    {
       "headline": "Russian attacks kill 12 civilians across Ukraine while drone incursions rattle European neighbors",
       "sent_at": "2026-12-27T18:14:36.232413+00:00"
     },
@@ -47,6 +39,18 @@
     {
       "headline": "Axis Bank detects cyberattack as 11th Indian financial institution hit",
       "sent_at": "2026-12-28T07:10:10.998226+00:00"
+    },
+    {
+      "headline": "US Strikes Cuban Naval Base Spark Global Condemnation",
+      "sent_at": "2026-12-28T12:31:43.916660+00:00"
+    },
+    {
+      "headline": "UNMANND Secures $5 Million for Defense Tech Expansion",
+      "sent_at": "2026-12-28T12:31:43.916660+00:00"
+    },
+    {
+      "headline": "India Rejects Sheikh Hasina Extradition Request From Dhaka",
+      "sent_at": "2026-12-28T12:31:43.916660+00:00"
     }
   ]
 }
