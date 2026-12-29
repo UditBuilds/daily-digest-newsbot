@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US Strikes Cuban Naval Base Spark Global Condemnation",
-      "sent_at": "2026-12-28T12:31:43.916660+00:00"
-    },
-    {
-      "headline": "UNMANND Secures $5 Million for Defense Tech Expansion",
-      "sent_at": "2026-12-28T12:31:43.916660+00:00"
-    },
-    {
-      "headline": "India Rejects Sheikh Hasina Extradition Request From Dhaka",
-      "sent_at": "2026-12-28T12:31:43.916660+00:00"
-    },
-    {
       "headline": "US military strikes on Cuba trigger market sell-offs and defense stock gains",
       "sent_at": "2026-12-28T22:50:50.053994+00:00"
     },
@@ -39,6 +27,26 @@
     {
       "headline": "UIDAI Sets 2027 Aadhaar Update Deadlines",
       "sent_at": "2026-12-29T07:31:35.659402+00:00"
+    },
+    {
+      "headline": "World Powers Urge US to Halt Cuba Strikes at Emergency UN Session",
+      "sent_at": "2026-12-29T20:17:07.741576+00:00"
+    },
+    {
+      "headline": "Anthropic Removes Claude Desktop Tracking Tool After User Backlash",
+      "sent_at": "2026-12-29T20:17:07.741576+00:00"
+    },
+    {
+      "headline": "PhysicsWallah Approves Acquisition of Majority Stake in SmartSchool",
+      "sent_at": "2026-12-29T20:17:07.741576+00:00"
+    },
+    {
+      "headline": "India Questions Bangladesh Over Return of Former Prime Minister Sheikh Hasina",
+      "sent_at": "2026-12-29T20:17:07.741576+00:00"
+    },
+    {
+      "headline": "South Africa and India Launch Low-Cost Near-Space Access Program",
+      "sent_at": "2026-12-29T20:17:07.741576+00:00"
     }
   ]
 }
