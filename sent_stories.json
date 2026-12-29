@@ -1,38 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Trump allows China chip bill to become law without his signature",
-      "sent_at": "2026-12-28T00:31:42.078419+00:00"
-    },
-    {
-      "headline": "Google adds cryptography guardrails to Gemini AI models",
-      "sent_at": "2026-12-28T00:31:42.078419+00:00"
-    },
-    {
-      "headline": "Google DeepMind introduces dedicated cryptanalysis safeguards for Gemini",
-      "sent_at": "2026-12-28T00:31:42.078419+00:00"
-    },
-    {
-      "headline": "Indian startups complete 18 public market listings through 2025",
-      "sent_at": "2026-12-28T00:31:42.078419+00:00"
-    },
-    {
-      "headline": "Supreme Court warns state governments of contempt over human trafficking failures",
-      "sent_at": "2026-12-28T00:31:42.078419+00:00"
-    },
-    {
-      "headline": "Ousted Bangladesh PM Sheikh Hasina heads to border as clashes kill 1",
-      "sent_at": "2026-12-28T07:10:10.998226+00:00"
-    },
-    {
-      "headline": "SK Hynix earmarks $10 billion for 2027 AI semiconductor fund",
-      "sent_at": "2026-12-28T07:10:10.998226+00:00"
-    },
-    {
-      "headline": "Axis Bank detects cyberattack as 11th Indian financial institution hit",
-      "sent_at": "2026-12-28T07:10:10.998226+00:00"
-    },
-    {
       "headline": "US Strikes Cuban Naval Base Spark Global Condemnation",
       "sent_at": "2026-12-28T12:31:43.916660+00:00"
     },
@@ -55,6 +23,22 @@
     {
       "headline": "Gurugram homecare startup KleeNest secures $2.4 million in seed funding",
       "sent_at": "2026-12-28T22:50:50.053994+00:00"
+    },
+    {
+      "headline": "Bangladesh Summons Indian High Commissioner",
+      "sent_at": "2026-12-29T07:31:35.659402+00:00"
+    },
+    {
+      "headline": "Anthropic Removes Claude Desktop Scanner",
+      "sent_at": "2026-12-29T07:31:35.659402+00:00"
+    },
+    {
+      "headline": "FarEye Files DRHP For IPO",
+      "sent_at": "2026-12-29T07:31:35.659402+00:00"
+    },
+    {
+      "headline": "UIDAI Sets 2027 Aadhaar Update Deadlines",
+      "sent_at": "2026-12-29T07:31:35.659402+00:00"
     }
   ]
 }
