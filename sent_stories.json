@@ -1,22 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Bangladesh Summons Indian High Commissioner",
-      "sent_at": "2026-12-29T07:31:35.659402+00:00"
-    },
-    {
-      "headline": "Anthropic Removes Claude Desktop Scanner",
-      "sent_at": "2026-12-29T07:31:35.659402+00:00"
-    },
-    {
-      "headline": "FarEye Files DRHP For IPO",
-      "sent_at": "2026-12-29T07:31:35.659402+00:00"
-    },
-    {
-      "headline": "UIDAI Sets 2027 Aadhaar Update Deadlines",
-      "sent_at": "2026-12-29T07:31:35.659402+00:00"
-    },
-    {
       "headline": "World Powers Urge US to Halt Cuba Strikes at Emergency UN Session",
       "sent_at": "2026-12-29T20:17:07.741576+00:00"
     },
@@ -83,6 +67,26 @@
     {
       "headline": "Astronauts Complete Third Spacewalk to Restore International Space Station Cooling",
       "sent_at": "2026-12-30T06:58:11.985351+00:00"
+    },
+    {
+      "headline": "Turkey Removes Russian S-400 Air Defence Systems to Clear F-35 Path",
+      "sent_at": "2026-12-30T12:31:55.031029+00:00"
+    },
+    {
+      "headline": "Google Discloses Theft of Cutting-Edge AI Code in Christmas Breach",
+      "sent_at": "2026-12-30T12:31:55.031029+00:00"
+    },
+    {
+      "headline": "Anthropic Retracts Claude Desktop Device Inspection Tool Following Privacy Backlash",
+      "sent_at": "2026-12-30T12:31:55.031029+00:00"
+    },
+    {
+      "headline": "Indian Startup Funding Climbs to Four-Year High of $11.1 Billion in 2026",
+      "sent_at": "2026-12-30T12:31:55.031029+00:00"
+    },
+    {
+      "headline": "MoveInSync Files DRHP for IPO to Raise 320 Crore Rupees in Fresh Issue",
+      "sent_at": "2026-12-30T12:31:55.031029+00:00"
     }
   ]
 }
