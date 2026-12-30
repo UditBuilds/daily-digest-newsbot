@@ -10798,6 +10798,55 @@
         "YourStory"
       ],
       "sent_at": "2026-12-30T06:01:46+05:30"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "evening",
+      "theme": "US military strikes on Cuba draw global backlash while tech giants face security breaches and privacy crises.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US Strikes on Cuba Trigger Global Backlash and Deterrence Debates"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Google Confirms Hacker Stole Cutting-Edge Gemini AI Model Code"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Removes Claude Desktop Tracking Tool Following User Backlash"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Employee Commute Startup MoveInSync Files DRHP for ₹320 Crore IPO"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Pentagon Report Highlights Strained India-China Relations Following Operation Sindoor"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Astronauts Complete Third Spacewalk to Restore International Space Station Cooling"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-30T12:28:11+05:30"
     }
   ]
 }
