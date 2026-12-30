@@ -1,18 +1,6 @@
 {
   "sent": [
     {
-      "headline": "US military strikes on Cuba trigger market sell-offs and defense stock gains",
-      "sent_at": "2026-12-28T22:50:50.053994+00:00"
-    },
-    {
-      "headline": "Anthropic removes system scanner module from Claude desktop app following user surveillance backlash",
-      "sent_at": "2026-12-28T22:50:50.053994+00:00"
-    },
-    {
-      "headline": "Gurugram homecare startup KleeNest secures $2.4 million in seed funding",
-      "sent_at": "2026-12-28T22:50:50.053994+00:00"
-    },
-    {
       "headline": "Bangladesh Summons Indian High Commissioner",
       "sent_at": "2026-12-29T07:31:35.659402+00:00"
     },
@@ -47,6 +35,30 @@
     {
       "headline": "South Africa and India Launch Low-Cost Near-Space Access Program",
       "sent_at": "2026-12-29T20:17:07.741576+00:00"
+    },
+    {
+      "headline": "US Arrests Venezuelan Businessman with Maduro Ties on Money Laundering Charges",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
+    },
+    {
+      "headline": "XPeng CEO Projects Humanoid Robotics Will Outprofit Automotive Business",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
+    },
+    {
+      "headline": "Anthropic Removes Hidden Device Fingerprinting Module from Claude Desktop and Mobile Apps",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
+    },
+    {
+      "headline": "Maharashtra Government Sets January 31 Deadline for Bike Taxi Aggregators to Secure Permits",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
+    },
+    {
+      "headline": "India Questions Bangladesh Over Former Prime Minister Sheikh Hasina's Return",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
+    },
+    {
+      "headline": "South Africa and India Launch Low-Cost Near-Space Access Initiative for African Science",
+      "sent_at": "2026-12-30T00:31:46.190670+00:00"
     }
   ]
 }
