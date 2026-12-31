@@ -1,50 +1,6 @@
 {
   "sent": [
     {
-      "headline": "World Powers Urge US to Halt Cuba Strikes at Emergency UN Session",
-      "sent_at": "2026-12-29T20:17:07.741576+00:00"
-    },
-    {
-      "headline": "Anthropic Removes Claude Desktop Tracking Tool After User Backlash",
-      "sent_at": "2026-12-29T20:17:07.741576+00:00"
-    },
-    {
-      "headline": "PhysicsWallah Approves Acquisition of Majority Stake in SmartSchool",
-      "sent_at": "2026-12-29T20:17:07.741576+00:00"
-    },
-    {
-      "headline": "India Questions Bangladesh Over Return of Former Prime Minister Sheikh Hasina",
-      "sent_at": "2026-12-29T20:17:07.741576+00:00"
-    },
-    {
-      "headline": "South Africa and India Launch Low-Cost Near-Space Access Program",
-      "sent_at": "2026-12-29T20:17:07.741576+00:00"
-    },
-    {
-      "headline": "US Arrests Venezuelan Businessman with Maduro Ties on Money Laundering Charges",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
-      "headline": "XPeng CEO Projects Humanoid Robotics Will Outprofit Automotive Business",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
-      "headline": "Anthropic Removes Hidden Device Fingerprinting Module from Claude Desktop and Mobile Apps",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
-      "headline": "Maharashtra Government Sets January 31 Deadline for Bike Taxi Aggregators to Secure Permits",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
-      "headline": "India Questions Bangladesh Over Former Prime Minister Sheikh Hasina's Return",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
-      "headline": "South Africa and India Launch Low-Cost Near-Space Access Initiative for African Science",
-      "sent_at": "2026-12-30T00:31:46.190670+00:00"
-    },
-    {
       "headline": "US Strikes on Cuba Trigger Global Backlash and Deterrence Debates",
       "sent_at": "2026-12-30T06:58:11.985351+00:00"
     },
@@ -103,6 +59,22 @@
     {
       "headline": "Centre Forms Delimitation Commission with CEC Member",
       "sent_at": "2026-12-30T19:49:18.942939+00:00"
+    },
+    {
+      "headline": "Google Gemini Code Breach Triggers FBI Investigation",
+      "sent_at": "2026-12-31T00:31:48.989680+00:00"
+    },
+    {
+      "headline": "Anthropic Cuts Off SpaceX After Detecting Secret Grok Training on Claude",
+      "sent_at": "2026-12-31T00:31:48.989680+00:00"
+    },
+    {
+      "headline": "CoinSwitch Under Enforcement Directorate Radar for ₹47,000 Crore Cross-Border Transactions",
+      "sent_at": "2026-12-31T00:31:48.989680+00:00"
+    },
+    {
+      "headline": "Centre Constitutes Delimitation Commission with CEC as Ex Officio Member",
+      "sent_at": "2026-12-31T00:31:48.989680+00:00"
     }
   ]
 }

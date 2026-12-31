@@ -1,147 +1,6 @@
 {
   "briefs": [
     {
-      "date": "2026-10-01",
-      "slot": "morning",
-      "theme": "Google launches a powerful new AI model while the UK accuses China of tech espionage.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "UK accuses China of using academics to spy on AI and other tech research"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "Reddit is killing RSS feeds and ending public API access because of AI bots"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Google unveils Gemini 4 Argon, retaking benchmark lead over OpenAI and Anthropic"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Traders Call Off ‘No UPI Day’ Protest After Meeting FM Sitharaman"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "'A true hero': Netanyahu 'salutes' Indian pilot who stopped co-pilot from crashing plane"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-10-01T06:01:13+05:30"
-    },
-    {
-      "date": "2026-10-01",
-      "slot": "evening",
-      "theme": "Google launches its most powerful AI model, Gemini 4 Argon, while Apple Pay expands into India.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "China's Carmakers Target Record 12 Million Overseas Sales by 2026"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "AI Voice Startup ElevenLabs Doubles Valuation to $22 Billion"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "Google DeepMind Unveils Gemini 4 Argon, Restricting Access to Cyber Defenders"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "Apple Pay Launches in India"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "India Declares Drought Year as Monsoon Deficit Hits 13%"
-        },
-        {
-          "category": "SCIENCE & SPACE",
-          "headline": "NASA and International Partners Advance Work on Space Crops"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News DeepMind",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Google News Science",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "The Verge AI",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-10-01T11:48:30+05:30"
-    },
-    {
-      "date": "2026-10-01",
-      "slot": "evening",
-      "theme": "US and China advance sixth-generation fighter jets while Indian businesses see shifts in EV and digital payments.",
-      "stories": [
-        {
-          "category": "GEOPOLITICS",
-          "headline": "US says F-47 will be first sixth-gen jet. China’s J-36 and J-50 are already flying"
-        },
-        {
-          "category": "AI & TECH",
-          "headline": "California Bans AI-Powered Firing Of Employees"
-        },
-        {
-          "category": "AI RELEASES",
-          "headline": "OpenAI Dots Launch: GPT-6.1 Astra Pulled Over Safety [2026]"
-        },
-        {
-          "category": "INDIA BUSINESS",
-          "headline": "SBI Mutual Fund Doubles Down On Swiggy, Buys Stock Worth ₹300 Cr"
-        },
-        {
-          "category": "INDIA NEWS",
-          "headline": "Was flydubai cockpit attack planned? UAE probe to examine possible terror link"
-        }
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC News",
-        "Google News AI",
-        "Google News Anthropic",
-        "Google News Geopolitics",
-        "Google News OpenAI",
-        "Inc42",
-        "Reuters World",
-        "South China Morning Post",
-        "TechCrunch AI",
-        "The Hindu National",
-        "The Ken",
-        "Times of India Top Stories",
-        "YourStory"
-      ],
-      "sent_at": "2026-10-01T18:01:37+05:30"
-    },
-    {
       "date": "2026-10-02",
       "slot": "evening",
       "theme": "UK police arrest a man over a suspected Iran-related airbase plot, while Shopify launches an AI tool for store creation.",
@@ -10933,6 +10792,47 @@
         "YourStory"
       ],
       "sent_at": "2026-12-31T01:19:18+05:30"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "morning",
+      "theme": "Anthropic cuts off SpaceX after catching Elon Musk's company using Claude to train Grok while the Indian government constitutes a national delimitation commission.",
+      "stories": [
+        {
+          "category": "AI & TECH",
+          "headline": "Google Gemini Code Breach Triggers FBI Investigation"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "Anthropic Cuts Off SpaceX After Detecting Secret Grok Training on Claude"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "CoinSwitch Under Enforcement Directorate Radar for ₹47,000 Crore Cross-Border Transactions"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Centre Constitutes Delimitation Commission with CEC as Ex Officio Member"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News OpenAI",
+        "Google News Science",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-31T06:01:48+05:30"
     }
   ]
 }
