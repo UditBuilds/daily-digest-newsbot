@@ -10875,6 +10875,44 @@
         "YourStory"
       ],
       "sent_at": "2026-12-31T12:30:28+05:30"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "evening",
+      "theme": "India mobilizes national forces for a deadly Kashmir avalanche while New Delhi restricts foreign AI usage over data sovereignty.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "At least 65 people die after massive avalanche strikes Gund Gul Sheikh village in Jammu and Kashmir"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Indian government issues data security warning against sharing sensitive files with foreign AI models"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Ola Electric drops to eighth position in December electric two-wheeler registrations"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Hundreds of protesters march toward Indian High Commission in Dhaka before police intervention"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Geopolitics",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-31T18:01:43+05:30"
     }
   ]
 }
