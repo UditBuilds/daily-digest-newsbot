@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Turkey Removes Russian S-400 Air Defence Systems to Clear F-35 Path",
-      "sent_at": "2026-12-30T12:31:55.031029+00:00"
-    },
-    {
-      "headline": "Google Discloses Theft of Cutting-Edge AI Code in Christmas Breach",
-      "sent_at": "2026-12-30T12:31:55.031029+00:00"
-    },
-    {
-      "headline": "Anthropic Retracts Claude Desktop Device Inspection Tool Following Privacy Backlash",
-      "sent_at": "2026-12-30T12:31:55.031029+00:00"
-    },
-    {
-      "headline": "Indian Startup Funding Climbs to Four-Year High of $11.1 Billion in 2026",
-      "sent_at": "2026-12-30T12:31:55.031029+00:00"
-    },
-    {
-      "headline": "MoveInSync Files DRHP for IPO to Raise 320 Crore Rupees in Fresh Issue",
-      "sent_at": "2026-12-30T12:31:55.031029+00:00"
-    },
-    {
-      "headline": "Google Gemini Code Breached in Cyberattack",
-      "sent_at": "2026-12-30T19:49:18.942939+00:00"
-    },
-    {
-      "headline": "Anthropic Cuts Off SpaceX and Tesla Over Grok Training",
-      "sent_at": "2026-12-30T19:49:18.942939+00:00"
-    },
-    {
-      "headline": "Fintech and AI Capture 40% of Indian Startup Funding",
-      "sent_at": "2026-12-30T19:49:18.942939+00:00"
-    },
-    {
-      "headline": "Centre Forms Delimitation Commission with CEC Member",
-      "sent_at": "2026-12-30T19:49:18.942939+00:00"
-    },
-    {
       "headline": "Google Gemini Code Breach Triggers FBI Investigation",
       "sent_at": "2026-12-31T00:31:48.989680+00:00"
     },
@@ -87,6 +51,26 @@
     {
       "headline": "Hundreds of protesters march toward Indian High Commission in Dhaka before police intervention",
       "sent_at": "2026-12-31T12:31:43.820372+00:00"
+    },
+    {
+      "headline": "Iran prepares for prolonged status quo under Trump presidency",
+      "sent_at": "2026-12-31T20:03:26.845283+00:00"
+    },
+    {
+      "headline": "xAI grants select external users access to Grok 5 preview",
+      "sent_at": "2026-12-31T20:03:26.845283+00:00"
+    },
+    {
+      "headline": "Spinny grows fiscal operating revenue 25% to ₹5,820 crore in FY26",
+      "sent_at": "2026-12-31T20:03:26.845283+00:00"
+    },
+    {
+      "headline": "Avalanche buries Gurez valley village along Line of Control, killing 31",
+      "sent_at": "2026-12-31T20:03:26.845283+00:00"
+    },
+    {
+      "headline": "Pakistan astronaut urges STEM education aboard Chinese space station",
+      "sent_at": "2026-12-31T20:03:26.845283+00:00"
     }
   ]
 }

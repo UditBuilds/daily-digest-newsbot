@@ -10913,6 +10913,51 @@
         "YourStory"
       ],
       "sent_at": "2026-12-31T18:01:43+05:30"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "theme": "Iran prepares for extended geopolitical friction as Asian tech hubs and Indian startups navigate shifting market realities at the start of 2027.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "Iran prepares for prolonged status quo under Trump presidency"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "xAI grants select external users access to Grok 5 preview"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Spinny grows fiscal operating revenue 25% to ₹5,820 crore in FY26"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Avalanche buries Gurez valley village along Line of Control, killing 31"
+        },
+        {
+          "category": "SCIENCE & SPACE",
+          "headline": "Pakistan astronaut urges STEM education aboard Chinese space station"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News Science",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "The Verge AI",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2027-01-01T01:33:26+05:30"
     }
   ]
 }
