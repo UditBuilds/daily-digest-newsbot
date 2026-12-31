@@ -10833,6 +10833,48 @@
         "YourStory"
       ],
       "sent_at": "2026-12-31T06:01:48+05:30"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "evening",
+      "theme": "Elon Musk's SpaceX navigates a high-stakes Anthropic dispute while Indian startups defend data security and crypto compliance.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "China Debuts Amphibious Tank Killer for Taiwan Staging"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "NSA Discloses Encryption Vulnerabilities Tied to AI Discoveries"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "SpaceX Restores Anthropic Access Following Training Dispute"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "CoinSwitch Seeks FEMA Clarification Amid Enforcement Directorate Probe"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "UIDAI Concludes Six-Month Free Aadhaar Email Update Window"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "The Ken",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2026-12-31T12:30:28+05:30"
     }
   ]
 }
