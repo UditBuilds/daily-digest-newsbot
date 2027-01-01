@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Google Gemini Code Breach Triggers FBI Investigation",
-      "sent_at": "2026-12-31T00:31:48.989680+00:00"
-    },
-    {
-      "headline": "Anthropic Cuts Off SpaceX After Detecting Secret Grok Training on Claude",
-      "sent_at": "2026-12-31T00:31:48.989680+00:00"
-    },
-    {
-      "headline": "CoinSwitch Under Enforcement Directorate Radar for ₹47,000 Crore Cross-Border Transactions",
-      "sent_at": "2026-12-31T00:31:48.989680+00:00"
-    },
-    {
-      "headline": "Centre Constitutes Delimitation Commission with CEC as Ex Officio Member",
-      "sent_at": "2026-12-31T00:31:48.989680+00:00"
-    },
-    {
-      "headline": "China Debuts Amphibious Tank Killer for Taiwan Staging",
-      "sent_at": "2026-12-31T07:00:28.911395+00:00"
-    },
-    {
-      "headline": "NSA Discloses Encryption Vulnerabilities Tied to AI Discoveries",
-      "sent_at": "2026-12-31T07:00:28.911395+00:00"
-    },
-    {
-      "headline": "SpaceX Restores Anthropic Access Following Training Dispute",
-      "sent_at": "2026-12-31T07:00:28.911395+00:00"
-    },
-    {
-      "headline": "CoinSwitch Seeks FEMA Clarification Amid Enforcement Directorate Probe",
-      "sent_at": "2026-12-31T07:00:28.911395+00:00"
-    },
-    {
-      "headline": "UIDAI Concludes Six-Month Free Aadhaar Email Update Window",
-      "sent_at": "2026-12-31T07:00:28.911395+00:00"
-    },
-    {
       "headline": "At least 65 people die after massive avalanche strikes Gund Gul Sheikh village in Jammu and Kashmir",
       "sent_at": "2026-12-31T12:31:43.820372+00:00"
     },
@@ -83,6 +47,26 @@
     {
       "headline": "Avalanche buries Gurez village along LoC with 31 bodies recovered",
       "sent_at": "2027-01-01T00:31:34.626106+00:00"
+    },
+    {
+      "headline": "US raises tariffs on Canadian vehicles in trade war escalation",
+      "sent_at": "2027-01-01T07:25:50.169510+00:00"
+    },
+    {
+      "headline": "Anthropic promises Claude data safeguards and vendor audits after privacy lapses",
+      "sent_at": "2027-01-01T07:25:50.169510+00:00"
+    },
+    {
+      "headline": "xAI launches Grok 5 in limited beta with 50% API discount",
+      "sent_at": "2027-01-01T07:25:50.169510+00:00"
+    },
+    {
+      "headline": "India startup funding reaches four-year high of $11.1 billion in 2026",
+      "sent_at": "2027-01-01T07:25:50.169510+00:00"
+    },
+    {
+      "headline": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
+      "sent_at": "2027-01-01T07:25:50.169510+00:00"
     }
   ]
 }

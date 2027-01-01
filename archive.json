@@ -10791,6 +10791,50 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2027-01-01T06:01:34+05:30"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "theme": "Donald Trump escalates North American trade tensions by raising tariffs on Canadian vehicles while Indian startups cross $11.1 billion in annual funding.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US raises tariffs on Canadian vehicles in trade war escalation"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Anthropic promises Claude data safeguards and vendor audits after privacy lapses"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "xAI launches Grok 5 in limited beta with 50% API discount"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "India startup funding reaches four-year high of $11.1 billion in 2026"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India Startups",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "TechCrunch AI",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2027-01-01T12:55:50+05:30"
     }
   ]
 }
