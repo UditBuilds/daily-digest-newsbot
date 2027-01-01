@@ -10835,6 +10835,49 @@
         "YourStory"
       ],
       "sent_at": "2027-01-01T12:55:50+05:30"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "evening",
+      "theme": "Anthropic admits sharing Claude chat data with fraud vendors for 2.5 years while India's startup funding hits an $11.1B four-year high.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "China promises continued energy aid to Cuba following US military strikes"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Anthropic admits sharing Claude chat titles with fraud detection firm Sift for 2.5 years"
+        },
+        {
+          "category": "AI RELEASES",
+          "headline": "xAI launches Grok 5 in limited beta with 50% API discount"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "India startup funding reaches four-year high of $11.1B in 2026"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "India and Pakistan exchange nuclear installation lists under 36-year bilateral pact"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Google News India Startups",
+        "Google News xAI Grok",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2027-01-01T18:01:35+05:30"
     }
   ]
 }
