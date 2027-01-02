@@ -1,42 +1,6 @@
 {
   "sent": [
     {
-      "headline": "At least 65 people die after massive avalanche strikes Gund Gul Sheikh village in Jammu and Kashmir",
-      "sent_at": "2026-12-31T12:31:43.820372+00:00"
-    },
-    {
-      "headline": "Indian government issues data security warning against sharing sensitive files with foreign AI models",
-      "sent_at": "2026-12-31T12:31:43.820372+00:00"
-    },
-    {
-      "headline": "Ola Electric drops to eighth position in December electric two-wheeler registrations",
-      "sent_at": "2026-12-31T12:31:43.820372+00:00"
-    },
-    {
-      "headline": "Hundreds of protesters march toward Indian High Commission in Dhaka before police intervention",
-      "sent_at": "2026-12-31T12:31:43.820372+00:00"
-    },
-    {
-      "headline": "Iran prepares for prolonged status quo under Trump presidency",
-      "sent_at": "2026-12-31T20:03:26.845283+00:00"
-    },
-    {
-      "headline": "xAI grants select external users access to Grok 5 preview",
-      "sent_at": "2026-12-31T20:03:26.845283+00:00"
-    },
-    {
-      "headline": "Spinny grows fiscal operating revenue 25% to ₹5,820 crore in FY26",
-      "sent_at": "2026-12-31T20:03:26.845283+00:00"
-    },
-    {
-      "headline": "Avalanche buries Gurez valley village along Line of Control, killing 31",
-      "sent_at": "2026-12-31T20:03:26.845283+00:00"
-    },
-    {
-      "headline": "Pakistan astronaut urges STEM education aboard Chinese space station",
-      "sent_at": "2026-12-31T20:03:26.845283+00:00"
-    },
-    {
       "headline": "Trump raises Canada auto tariffs to 35%",
       "sent_at": "2027-01-01T00:31:34.626106+00:00"
     },
@@ -87,6 +51,26 @@
     {
       "headline": "India and Pakistan exchange nuclear installation lists under 36-year bilateral pact",
       "sent_at": "2027-01-01T12:31:35.033269+00:00"
+    },
+    {
+      "headline": "US and Israel Launch Heavy Strikes on Iran",
+      "sent_at": "2027-01-02T00:31:31.019804+00:00"
+    },
+    {
+      "headline": "Anthropic Admits Unintentional Data Sharing with Fraud Vendor",
+      "sent_at": "2027-01-02T00:31:31.019804+00:00"
+    },
+    {
+      "headline": "Zepto Secures ₹444 Crore in Pre-IPO Round",
+      "sent_at": "2027-01-02T00:31:31.019804+00:00"
+    },
+    {
+      "headline": "Hormuz Crisis Transforms Indian Ports Into Transshipment Hubs",
+      "sent_at": "2027-01-02T00:31:31.019804+00:00"
+    },
+    {
+      "headline": "NASA James Webb Telescope Captures Star Destruction",
+      "sent_at": "2027-01-02T00:31:31.019804+00:00"
     }
   ]
 }
