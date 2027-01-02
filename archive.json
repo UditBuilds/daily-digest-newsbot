@@ -10728,6 +10728,43 @@
         "Times of India Top Stories"
       ],
       "sent_at": "2027-01-02T06:01:31+05:30"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "evening",
+      "theme": "US strikes on Iran and Microsoft's security AI release signal escalating security stakes globally.",
+      "stories": [
+        {
+          "category": "GEOPOLITICS",
+          "headline": "US and Israel launch fresh military strikes on Iran"
+        },
+        {
+          "category": "AI & TECH",
+          "headline": "Microsoft releases MAI Cyber 2 Flash for software vulnerability detection"
+        },
+        {
+          "category": "INDIA BUSINESS",
+          "headline": "Indian edtech funding drops 39% to $91 million in 2026"
+        },
+        {
+          "category": "INDIA NEWS",
+          "headline": "Vikram Misri appointed as India's additional national security advisor"
+        }
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC News",
+        "Google News AI",
+        "Google News Anthropic",
+        "Google News Geopolitics",
+        "Inc42",
+        "Reuters World",
+        "South China Morning Post",
+        "The Hindu National",
+        "Times of India Top Stories",
+        "YourStory"
+      ],
+      "sent_at": "2027-01-02T18:01:37+05:30"
     }
   ]
 }

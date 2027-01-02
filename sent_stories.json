@@ -1,58 +1,6 @@
 {
   "sent": [
     {
-      "headline": "Trump raises Canada auto tariffs to 35%",
-      "sent_at": "2027-01-01T00:31:34.626106+00:00"
-    },
-    {
-      "headline": "Spinny revenue jumps 25% to ₹5,820 crore in FY26",
-      "sent_at": "2027-01-01T00:31:34.626106+00:00"
-    },
-    {
-      "headline": "Avalanche buries Gurez village along LoC with 31 bodies recovered",
-      "sent_at": "2027-01-01T00:31:34.626106+00:00"
-    },
-    {
-      "headline": "US raises tariffs on Canadian vehicles in trade war escalation",
-      "sent_at": "2027-01-01T07:25:50.169510+00:00"
-    },
-    {
-      "headline": "Anthropic promises Claude data safeguards and vendor audits after privacy lapses",
-      "sent_at": "2027-01-01T07:25:50.169510+00:00"
-    },
-    {
-      "headline": "xAI launches Grok 5 in limited beta with 50% API discount",
-      "sent_at": "2027-01-01T07:25:50.169510+00:00"
-    },
-    {
-      "headline": "India startup funding reaches four-year high of $11.1 billion in 2026",
-      "sent_at": "2027-01-01T07:25:50.169510+00:00"
-    },
-    {
-      "headline": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
-      "sent_at": "2027-01-01T07:25:50.169510+00:00"
-    },
-    {
-      "headline": "China promises continued energy aid to Cuba following US military strikes",
-      "sent_at": "2027-01-01T12:31:35.033269+00:00"
-    },
-    {
-      "headline": "Anthropic admits sharing Claude chat titles with fraud detection firm Sift for 2.5 years",
-      "sent_at": "2027-01-01T12:31:35.033269+00:00"
-    },
-    {
-      "headline": "xAI launches Grok 5 in limited beta with 50% API discount",
-      "sent_at": "2027-01-01T12:31:35.033269+00:00"
-    },
-    {
-      "headline": "India startup funding reaches four-year high of $11.1B in 2026",
-      "sent_at": "2027-01-01T12:31:35.033269+00:00"
-    },
-    {
-      "headline": "India and Pakistan exchange nuclear installation lists under 36-year bilateral pact",
-      "sent_at": "2027-01-01T12:31:35.033269+00:00"
-    },
-    {
       "headline": "US and Israel Launch Heavy Strikes on Iran",
       "sent_at": "2027-01-02T00:31:31.019804+00:00"
     },
@@ -71,6 +19,22 @@
     {
       "headline": "NASA James Webb Telescope Captures Star Destruction",
       "sent_at": "2027-01-02T00:31:31.019804+00:00"
+    },
+    {
+      "headline": "US and Israel launch fresh military strikes on Iran",
+      "sent_at": "2027-01-02T12:31:37.638990+00:00"
+    },
+    {
+      "headline": "Microsoft releases MAI Cyber 2 Flash for software vulnerability detection",
+      "sent_at": "2027-01-02T12:31:37.638990+00:00"
+    },
+    {
+      "headline": "Indian edtech funding drops 39% to $91 million in 2026",
+      "sent_at": "2027-01-02T12:31:37.638990+00:00"
+    },
+    {
+      "headline": "Vikram Misri appointed as India's additional national security advisor",
+      "sent_at": "2027-01-02T12:31:37.638990+00:00"
     }
   ]
 }
